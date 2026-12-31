@@ -1,0 +1,12 @@
+﻿id,category,where,origin,evidence,licence,credit
+1,角色造型与绑定,01_project — CHR_Shuo 和 CHR_Guan,本单设计制作,MS_ 和 WD_ 网格、权重与两副骨架,rights/GRANT.md,约定用途免额外署名
+2,信匣、衣襟和腰扣,MS_34_Dispatch 与服装分件,本单设计制作,扣环、肩带与专用动画骨,rights/GRANT.md,约定用途免额外署名
+3,屋脊、城楼、街市和植被,02_RIDGE、04_TOWN、06_RANGE,本单设计制作,场景几何与本件内实例,rights/GRANT.md,约定用途免额外署名
+4,跨越道具,03_PROPS 与两段檐口,本单设计制作,PROP_01、PROP_03、行走面网格,rights/GRANT.md,约定用途免额外署名
+5,表面、材质和灯光,着色与场景世界、08_LIGHT,自建程序材质与几何,原生材质节点、灯具及场景世界,rights/GRANT.md,约定用途免额外署名
+6,双人运动,RIG_Shuo 和 RIG_Guan,自编动作,手指、表情、身体、飘带与盔缨通道,rights/GRANT.md,约定用途免额外署名
+7,飞燕、瓦屑、落叶与布幡,05_MOTION 和市集,本单设计制作,网格、形态键、动作曲线,rights/GRANT.md,约定用途免额外署名
+8,镜头与后期,07_CAMERA 和场景合成器,本单设计制作,shotlist.csv 与四摄影机,rights/GRANT.md,约定用途免额外署名
+9,脚本与说明,05_edit、各目录文档、清单,本件自编,可读源文件与 TEST.md,rights/GRANT.md,约定用途免额外署名
+10,原图和编码,04_render、07_output、08_preview,由本工程直接生成,原图、同帧核对图和 frames.csv,rights/GRANT.md,约定用途免额外署名
+11,第三方素材,全部文件,零项,rights/SOURCE.md,需另附许可证 0 项,无

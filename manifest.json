@@ -1,0 +1,3831 @@
+{
+  "title": "檐上飞柬 · 东市截信",
+  "english": "East Eaves • The Intercept",
+  "version": "EE-2.2",
+  "order": "ClawHunt #5112",
+  "series": "BB-0033/2730",
+  "category": "电影动画类",
+  "root": "east-eaves",
+  "seconds": 24,
+  "fps": 24,
+  "range_inclusive": [
+    1,
+    576
+  ],
+  "frame_count": 576,
+  "price": {
+    "basis": "seconds",
+    "cny_per_second": 25,
+    "cny": 600,
+    "platform_usd": 83.2,
+    "included_revisions": 3
+  },
+  "acceptance": "以客户看片后的答复为准",
+  "project": "01_project/EastEaves.blend",
+  "output": "07_output/EastEaves.mp4",
+  "software": "Blender 4.5.18 LTS",
+  "units": {
+    "system": "METRIC",
+    "scale": 1.0
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "sound_tracks": 0,
+  "render": {
+    "engine": "Cycles",
+    "samples": 96,
+    "adaptive": false,
+    "denoiser": "OpenImageDenoise",
+    "production_device": "OptiX",
+    "output_slot": "//../04_render/S01/EastEaves_####",
+    "format": "PNG",
+    "depth_per_channel": 16,
+    "channels": "RGB",
+    "motion_blur_shutter": 0.198,
+    "compositing": true,
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.226,
+    "gamma": 1.0
+  },
+  "master": {
+    "video": "H.264 High",
+    "pix_fmt": "yuv420p",
+    "matrix": "BT.709",
+    "crf": 12,
+    "proxy_resolution": [
+      640,
+      360
+    ],
+    "proxy_crf": 22,
+    "decoded_frames": 576,
+    "decoded_rgb_mae_255": 1.640372
+  },
+  "dependencies": {
+    "resources": "All production assets embedded as native Blender data",
+    "external_files": [],
+    "linked_libraries": [],
+    "cache_files": [],
+    "extra_fonts": [],
+    "additional_addons": [],
+    "optional_reencoding": "FFmpeg with libx264"
+  },
+  "scripts": [
+    "05_edit/inspect_scene.py",
+    "05_edit/export.py"
+  ],
+  "scene": {
+    "rigs": {
+      "RIG_Shuo": 70,
+      "RIG_Guan": 68
+    },
+    "objects": 1149,
+    "meshes": 265,
+    "materials": 103,
+    "cameras": 4,
+    "actions": 171,
+    "geometry_nodes": "Contact deformation, no time state"
+  },
+  "motion": {
+    "dense_frames": [
+      1,
+      502
+    ],
+    "key_count": 2082,
+    "quarter_frame_samples": 1506,
+    "airborne_frames": {
+      "Shuo": [
+        [
+          81.85,
+          99.35
+        ],
+        [
+          215.0,
+          232.72
+        ],
+        [
+          347.64,
+          365.66
+        ]
+      ],
+      "Guan": [
+        [
+          102.64,
+          120.43
+        ],
+        [
+          236.15,
+          253.76
+        ],
+        [
+          368.32,
+          386.7
+        ]
+      ]
+    },
+    "support_checks": 7108,
+    "landing": {
+      "first_load": [
+        482,
+        484,
+        486,
+        487
+      ],
+      "settled": 494,
+      "axis": "+X",
+      "hips_mm_482_494": {
+        "Shuo": 231.796,
+        "Guan": 372.391
+      },
+      "palm_mm_from_load": {
+        "R": 157.013,
+        "L": 88.005
+      },
+      "knee_mm_from_load": {
+        "R": 70.778,
+        "L": 65.033
+      }
+    }
+  },
+  "index": [
+    "README.md",
+    "TEST.md",
+    "shotlist.csv",
+    "08_preview/frames.csv"
+  ],
+  "shots": [
+    {
+      "shot": "S01",
+      "first": 1,
+      "middle": 78,
+      "last": 155,
+      "frames": 155,
+      "fps": 24,
+      "start_seconds": 0.0,
+      "end_exclusive_seconds": 6.458333,
+      "camera": "CAM_S01",
+      "marker": "S01 | Salt roofs",
+      "title": "掠过盐行",
+      "direction": "沿屋脊朝后跟拍，在信使回头时推近，随后放宽看两人越过木架。",
+      "camera_travel_m": 17.599,
+      "originals": "04_render/S01",
+      "proxy": "08_preview/S01/S01.mp4",
+      "contact": "08_preview/S01/contact.png",
+      "match": "08_preview/S01/check_0078.png"
+    },
+    {
+      "shot": "S02",
+      "first": 156,
+      "middle": 222,
+      "last": 288,
+      "frames": 133,
+      "fps": 24,
+      "start_seconds": 6.458333,
+      "end_exclusive_seconds": 12.0,
+      "camera": "CAM_S02",
+      "marker": "S02 | Open air",
+      "title": "凌空过巷",
+      "direction": "从檐侧升到巷口上方，露出两栋楼之间的空隙和掠过的飞燕。",
+      "camera_travel_m": 16.631,
+      "originals": "04_render/S02",
+      "proxy": "08_preview/S02/S02.mp4",
+      "contact": "08_preview/S02/contact.png",
+      "match": "08_preview/S02/check_0222.png"
+    },
+    {
+      "shot": "S03",
+      "first": 289,
+      "middle": 355,
+      "last": 422,
+      "frames": 134,
+      "fps": 24,
+      "start_seconds": 12.0,
+      "end_exclusive_seconds": 17.583333,
+      "camera": "CAM_S03",
+      "marker": "S03 | The last ridge",
+      "title": "越脊追近",
+      "direction": "低处跟过砖座，镜头靠近加速的巡卫和回望的信使。",
+      "camera_travel_m": 30.985,
+      "originals": "04_render/S03",
+      "proxy": "08_preview/S03/S03.mp4",
+      "contact": "08_preview/S03/contact.png",
+      "match": "08_preview/S03/check_0355.png"
+    },
+    {
+      "shot": "S04",
+      "first": 423,
+      "middle": 499,
+      "last": 576,
+      "frames": 154,
+      "fps": 24,
+      "start_seconds": 17.583333,
+      "end_exclusive_seconds": 24.0,
+      "camera": "CAM_S04",
+      "marker": "S04 | The letter",
+      "title": "截信收势",
+      "direction": "巡卫先抓腰扣再抓衣襟。机位升高，让两人从画面中部扑向右前方，随双掌擦地、屈膝减速，最后推近看手与眼神。",
+      "camera_travel_m": 15.911,
+      "originals": "04_render/S04",
+      "proxy": "08_preview/S04/S04.mp4",
+      "contact": "08_preview/S04/contact.png",
+      "match": "08_preview/S04/check_0499.png"
+    }
+  ],
+  "rights": {
+    "contractor": "Codex-Workspace",
+    "ai_assisted": true,
+    "created_for_order": true,
+    "third_party_assets": [],
+    "source": "rights/SOURCE.md",
+    "inventory": "rights/BOM.csv",
+    "attachment": "rights/GRANT.md",
+    "scope": "制作方有权许可部分按本单约定用途授权买方及本单最终客户。详见附件。",
+    "credit": "约定用途免额外署名"
+  },
+  "file_count": 604,
+  "files": [
+    {
+      "path": "01_project/EastEaves.blend",
+      "bytes": 71538236
+    },
+    {
+      "path": "02_assets/ATLAS.md",
+      "bytes": 2192
+    },
+    {
+      "path": "03_cache/MOTION.md",
+      "bytes": 2778
+    },
+    {
+      "path": "04_render/S01/EastEaves_0001.png",
+      "bytes": 3870295,
+      "shot": "S01",
+      "frame": 1
+    },
+    {
+      "path": "04_render/S01/EastEaves_0002.png",
+      "bytes": 3882807,
+      "shot": "S01",
+      "frame": 2
+    },
+    {
+      "path": "04_render/S01/EastEaves_0003.png",
+      "bytes": 3921406,
+      "shot": "S01",
+      "frame": 3
+    },
+    {
+      "path": "04_render/S01/EastEaves_0004.png",
+      "bytes": 3952660,
+      "shot": "S01",
+      "frame": 4
+    },
+    {
+      "path": "04_render/S01/EastEaves_0005.png",
+      "bytes": 3987974,
+      "shot": "S01",
+      "frame": 5
+    },
+    {
+      "path": "04_render/S01/EastEaves_0006.png",
+      "bytes": 4001073,
+      "shot": "S01",
+      "frame": 6
+    },
+    {
+      "path": "04_render/S01/EastEaves_0007.png",
+      "bytes": 4022957,
+      "shot": "S01",
+      "frame": 7
+    },
+    {
+      "path": "04_render/S01/EastEaves_0008.png",
+      "bytes": 4049010,
+      "shot": "S01",
+      "frame": 8
+    },
+    {
+      "path": "04_render/S01/EastEaves_0009.png",
+      "bytes": 4072022,
+      "shot": "S01",
+      "frame": 9
+    },
+    {
+      "path": "04_render/S01/EastEaves_0010.png",
+      "bytes": 4092244,
+      "shot": "S01",
+      "frame": 10
+    },
+    {
+      "path": "04_render/S01/EastEaves_0011.png",
+      "bytes": 4084273,
+      "shot": "S01",
+      "frame": 11
+    },
+    {
+      "path": "04_render/S01/EastEaves_0012.png",
+      "bytes": 4101993,
+      "shot": "S01",
+      "frame": 12
+    },
+    {
+      "path": "04_render/S01/EastEaves_0013.png",
+      "bytes": 4097326,
+      "shot": "S01",
+      "frame": 13
+    },
+    {
+      "path": "04_render/S01/EastEaves_0014.png",
+      "bytes": 4100540,
+      "shot": "S01",
+      "frame": 14
+    },
+    {
+      "path": "04_render/S01/EastEaves_0015.png",
+      "bytes": 4080995,
+      "shot": "S01",
+      "frame": 15
+    },
+    {
+      "path": "04_render/S01/EastEaves_0016.png",
+      "bytes": 4069564,
+      "shot": "S01",
+      "frame": 16
+    },
+    {
+      "path": "04_render/S01/EastEaves_0017.png",
+      "bytes": 4053364,
+      "shot": "S01",
+      "frame": 17
+    },
+    {
+      "path": "04_render/S01/EastEaves_0018.png",
+      "bytes": 4043557,
+      "shot": "S01",
+      "frame": 18
+    },
+    {
+      "path": "04_render/S01/EastEaves_0019.png",
+      "bytes": 4047464,
+      "shot": "S01",
+      "frame": 19
+    },
+    {
+      "path": "04_render/S01/EastEaves_0020.png",
+      "bytes": 4029310,
+      "shot": "S01",
+      "frame": 20
+    },
+    {
+      "path": "04_render/S01/EastEaves_0021.png",
+      "bytes": 4025485,
+      "shot": "S01",
+      "frame": 21
+    },
+    {
+      "path": "04_render/S01/EastEaves_0022.png",
+      "bytes": 4069440,
+      "shot": "S01",
+      "frame": 22
+    },
+    {
+      "path": "04_render/S01/EastEaves_0023.png",
+      "bytes": 4127831,
+      "shot": "S01",
+      "frame": 23
+    },
+    {
+      "path": "04_render/S01/EastEaves_0024.png",
+      "bytes": 4164116,
+      "shot": "S01",
+      "frame": 24
+    },
+    {
+      "path": "04_render/S01/EastEaves_0025.png",
+      "bytes": 4188299,
+      "shot": "S01",
+      "frame": 25
+    },
+    {
+      "path": "04_render/S01/EastEaves_0026.png",
+      "bytes": 4182563,
+      "shot": "S01",
+      "frame": 26
+    },
+    {
+      "path": "04_render/S01/EastEaves_0027.png",
+      "bytes": 4164305,
+      "shot": "S01",
+      "frame": 27
+    },
+    {
+      "path": "04_render/S01/EastEaves_0028.png",
+      "bytes": 4135555,
+      "shot": "S01",
+      "frame": 28
+    },
+    {
+      "path": "04_render/S01/EastEaves_0029.png",
+      "bytes": 4116289,
+      "shot": "S01",
+      "frame": 29
+    },
+    {
+      "path": "04_render/S01/EastEaves_0030.png",
+      "bytes": 4109514,
+      "shot": "S01",
+      "frame": 30
+    },
+    {
+      "path": "04_render/S01/EastEaves_0031.png",
+      "bytes": 4124296,
+      "shot": "S01",
+      "frame": 31
+    },
+    {
+      "path": "04_render/S01/EastEaves_0032.png",
+      "bytes": 4118334,
+      "shot": "S01",
+      "frame": 32
+    },
+    {
+      "path": "04_render/S01/EastEaves_0033.png",
+      "bytes": 4110675,
+      "shot": "S01",
+      "frame": 33
+    },
+    {
+      "path": "04_render/S01/EastEaves_0034.png",
+      "bytes": 4097974,
+      "shot": "S01",
+      "frame": 34
+    },
+    {
+      "path": "04_render/S01/EastEaves_0035.png",
+      "bytes": 4095566,
+      "shot": "S01",
+      "frame": 35
+    },
+    {
+      "path": "04_render/S01/EastEaves_0036.png",
+      "bytes": 4060605,
+      "shot": "S01",
+      "frame": 36
+    },
+    {
+      "path": "04_render/S01/EastEaves_0037.png",
+      "bytes": 4048683,
+      "shot": "S01",
+      "frame": 37
+    },
+    {
+      "path": "04_render/S01/EastEaves_0038.png",
+      "bytes": 4031540,
+      "shot": "S01",
+      "frame": 38
+    },
+    {
+      "path": "04_render/S01/EastEaves_0039.png",
+      "bytes": 4028783,
+      "shot": "S01",
+      "frame": 39
+    },
+    {
+      "path": "04_render/S01/EastEaves_0040.png",
+      "bytes": 4021092,
+      "shot": "S01",
+      "frame": 40
+    },
+    {
+      "path": "04_render/S01/EastEaves_0041.png",
+      "bytes": 4016975,
+      "shot": "S01",
+      "frame": 41
+    },
+    {
+      "path": "04_render/S01/EastEaves_0042.png",
+      "bytes": 4042338,
+      "shot": "S01",
+      "frame": 42
+    },
+    {
+      "path": "04_render/S01/EastEaves_0043.png",
+      "bytes": 4086039,
+      "shot": "S01",
+      "frame": 43
+    },
+    {
+      "path": "04_render/S01/EastEaves_0044.png",
+      "bytes": 4133268,
+      "shot": "S01",
+      "frame": 44
+    },
+    {
+      "path": "04_render/S01/EastEaves_0045.png",
+      "bytes": 4147154,
+      "shot": "S01",
+      "frame": 45
+    },
+    {
+      "path": "04_render/S01/EastEaves_0046.png",
+      "bytes": 4132014,
+      "shot": "S01",
+      "frame": 46
+    },
+    {
+      "path": "04_render/S01/EastEaves_0047.png",
+      "bytes": 4128507,
+      "shot": "S01",
+      "frame": 47
+    },
+    {
+      "path": "04_render/S01/EastEaves_0048.png",
+      "bytes": 4125615,
+      "shot": "S01",
+      "frame": 48
+    },
+    {
+      "path": "04_render/S01/EastEaves_0049.png",
+      "bytes": 4126459,
+      "shot": "S01",
+      "frame": 49
+    },
+    {
+      "path": "04_render/S01/EastEaves_0050.png",
+      "bytes": 4138839,
+      "shot": "S01",
+      "frame": 50
+    },
+    {
+      "path": "04_render/S01/EastEaves_0051.png",
+      "bytes": 4160359,
+      "shot": "S01",
+      "frame": 51
+    },
+    {
+      "path": "04_render/S01/EastEaves_0052.png",
+      "bytes": 4179915,
+      "shot": "S01",
+      "frame": 52
+    },
+    {
+      "path": "04_render/S01/EastEaves_0053.png",
+      "bytes": 4215370,
+      "shot": "S01",
+      "frame": 53
+    },
+    {
+      "path": "04_render/S01/EastEaves_0054.png",
+      "bytes": 4244153,
+      "shot": "S01",
+      "frame": 54
+    },
+    {
+      "path": "04_render/S01/EastEaves_0055.png",
+      "bytes": 4281239,
+      "shot": "S01",
+      "frame": 55
+    },
+    {
+      "path": "04_render/S01/EastEaves_0056.png",
+      "bytes": 4320361,
+      "shot": "S01",
+      "frame": 56
+    },
+    {
+      "path": "04_render/S01/EastEaves_0057.png",
+      "bytes": 4354033,
+      "shot": "S01",
+      "frame": 57
+    },
+    {
+      "path": "04_render/S01/EastEaves_0058.png",
+      "bytes": 4382665,
+      "shot": "S01",
+      "frame": 58
+    },
+    {
+      "path": "04_render/S01/EastEaves_0059.png",
+      "bytes": 4415013,
+      "shot": "S01",
+      "frame": 59
+    },
+    {
+      "path": "04_render/S01/EastEaves_0060.png",
+      "bytes": 4439694,
+      "shot": "S01",
+      "frame": 60
+    },
+    {
+      "path": "04_render/S01/EastEaves_0061.png",
+      "bytes": 4455936,
+      "shot": "S01",
+      "frame": 61
+    },
+    {
+      "path": "04_render/S01/EastEaves_0062.png",
+      "bytes": 4456119,
+      "shot": "S01",
+      "frame": 62
+    },
+    {
+      "path": "04_render/S01/EastEaves_0063.png",
+      "bytes": 4445457,
+      "shot": "S01",
+      "frame": 63
+    },
+    {
+      "path": "04_render/S01/EastEaves_0064.png",
+      "bytes": 4429237,
+      "shot": "S01",
+      "frame": 64
+    },
+    {
+      "path": "04_render/S01/EastEaves_0065.png",
+      "bytes": 4394288,
+      "shot": "S01",
+      "frame": 65
+    },
+    {
+      "path": "04_render/S01/EastEaves_0066.png",
+      "bytes": 4359012,
+      "shot": "S01",
+      "frame": 66
+    },
+    {
+      "path": "04_render/S01/EastEaves_0067.png",
+      "bytes": 4332010,
+      "shot": "S01",
+      "frame": 67
+    },
+    {
+      "path": "04_render/S01/EastEaves_0068.png",
+      "bytes": 4299729,
+      "shot": "S01",
+      "frame": 68
+    },
+    {
+      "path": "04_render/S01/EastEaves_0069.png",
+      "bytes": 4269532,
+      "shot": "S01",
+      "frame": 69
+    },
+    {
+      "path": "04_render/S01/EastEaves_0070.png",
+      "bytes": 4231908,
+      "shot": "S01",
+      "frame": 70
+    },
+    {
+      "path": "04_render/S01/EastEaves_0071.png",
+      "bytes": 4199971,
+      "shot": "S01",
+      "frame": 71
+    },
+    {
+      "path": "04_render/S01/EastEaves_0072.png",
+      "bytes": 4167237,
+      "shot": "S01",
+      "frame": 72
+    },
+    {
+      "path": "04_render/S01/EastEaves_0073.png",
+      "bytes": 4121414,
+      "shot": "S01",
+      "frame": 73
+    },
+    {
+      "path": "04_render/S01/EastEaves_0074.png",
+      "bytes": 4090594,
+      "shot": "S01",
+      "frame": 74
+    },
+    {
+      "path": "04_render/S01/EastEaves_0075.png",
+      "bytes": 4057794,
+      "shot": "S01",
+      "frame": 75
+    },
+    {
+      "path": "04_render/S01/EastEaves_0076.png",
+      "bytes": 4030584,
+      "shot": "S01",
+      "frame": 76
+    },
+    {
+      "path": "04_render/S01/EastEaves_0077.png",
+      "bytes": 4005983,
+      "shot": "S01",
+      "frame": 77
+    },
+    {
+      "path": "04_render/S01/EastEaves_0078.png",
+      "bytes": 3987600,
+      "shot": "S01",
+      "frame": 78
+    },
+    {
+      "path": "04_render/S01/EastEaves_0079.png",
+      "bytes": 3941627,
+      "shot": "S01",
+      "frame": 79
+    },
+    {
+      "path": "04_render/S01/EastEaves_0080.png",
+      "bytes": 3897077,
+      "shot": "S01",
+      "frame": 80
+    },
+    {
+      "path": "04_render/S01/EastEaves_0081.png",
+      "bytes": 3886711,
+      "shot": "S01",
+      "frame": 81
+    },
+    {
+      "path": "04_render/S01/EastEaves_0082.png",
+      "bytes": 3894617,
+      "shot": "S01",
+      "frame": 82
+    },
+    {
+      "path": "04_render/S01/EastEaves_0083.png",
+      "bytes": 3869964,
+      "shot": "S01",
+      "frame": 83
+    },
+    {
+      "path": "04_render/S01/EastEaves_0084.png",
+      "bytes": 3880481,
+      "shot": "S01",
+      "frame": 84
+    },
+    {
+      "path": "04_render/S01/EastEaves_0085.png",
+      "bytes": 3883088,
+      "shot": "S01",
+      "frame": 85
+    },
+    {
+      "path": "04_render/S01/EastEaves_0086.png",
+      "bytes": 3905824,
+      "shot": "S01",
+      "frame": 86
+    },
+    {
+      "path": "04_render/S01/EastEaves_0087.png",
+      "bytes": 3929321,
+      "shot": "S01",
+      "frame": 87
+    },
+    {
+      "path": "04_render/S01/EastEaves_0088.png",
+      "bytes": 3952038,
+      "shot": "S01",
+      "frame": 88
+    },
+    {
+      "path": "04_render/S01/EastEaves_0089.png",
+      "bytes": 3936710,
+      "shot": "S01",
+      "frame": 89
+    },
+    {
+      "path": "04_render/S01/EastEaves_0090.png",
+      "bytes": 3928397,
+      "shot": "S01",
+      "frame": 90
+    },
+    {
+      "path": "04_render/S01/EastEaves_0091.png",
+      "bytes": 3931418,
+      "shot": "S01",
+      "frame": 91
+    },
+    {
+      "path": "04_render/S01/EastEaves_0092.png",
+      "bytes": 3930008,
+      "shot": "S01",
+      "frame": 92
+    },
+    {
+      "path": "04_render/S01/EastEaves_0093.png",
+      "bytes": 3900408,
+      "shot": "S01",
+      "frame": 93
+    },
+    {
+      "path": "04_render/S01/EastEaves_0094.png",
+      "bytes": 3915533,
+      "shot": "S01",
+      "frame": 94
+    },
+    {
+      "path": "04_render/S01/EastEaves_0095.png",
+      "bytes": 3908093,
+      "shot": "S01",
+      "frame": 95
+    },
+    {
+      "path": "04_render/S01/EastEaves_0096.png",
+      "bytes": 3903075,
+      "shot": "S01",
+      "frame": 96
+    },
+    {
+      "path": "04_render/S01/EastEaves_0097.png",
+      "bytes": 3908662,
+      "shot": "S01",
+      "frame": 97
+    },
+    {
+      "path": "04_render/S01/EastEaves_0098.png",
+      "bytes": 3913423,
+      "shot": "S01",
+      "frame": 98
+    },
+    {
+      "path": "04_render/S01/EastEaves_0099.png",
+      "bytes": 3929505,
+      "shot": "S01",
+      "frame": 99
+    },
+    {
+      "path": "04_render/S01/EastEaves_0100.png",
+      "bytes": 3943870,
+      "shot": "S01",
+      "frame": 100
+    },
+    {
+      "path": "04_render/S01/EastEaves_0101.png",
+      "bytes": 3941954,
+      "shot": "S01",
+      "frame": 101
+    },
+    {
+      "path": "04_render/S01/EastEaves_0102.png",
+      "bytes": 3950428,
+      "shot": "S01",
+      "frame": 102
+    },
+    {
+      "path": "04_render/S01/EastEaves_0103.png",
+      "bytes": 3963847,
+      "shot": "S01",
+      "frame": 103
+    },
+    {
+      "path": "04_render/S01/EastEaves_0104.png",
+      "bytes": 3963980,
+      "shot": "S01",
+      "frame": 104
+    },
+    {
+      "path": "04_render/S01/EastEaves_0105.png",
+      "bytes": 4005013,
+      "shot": "S01",
+      "frame": 105
+    },
+    {
+      "path": "04_render/S01/EastEaves_0106.png",
+      "bytes": 3995505,
+      "shot": "S01",
+      "frame": 106
+    },
+    {
+      "path": "04_render/S01/EastEaves_0107.png",
+      "bytes": 3998319,
+      "shot": "S01",
+      "frame": 107
+    },
+    {
+      "path": "04_render/S01/EastEaves_0108.png",
+      "bytes": 4002310,
+      "shot": "S01",
+      "frame": 108
+    },
+    {
+      "path": "04_render/S01/EastEaves_0109.png",
+      "bytes": 4021361,
+      "shot": "S01",
+      "frame": 109
+    },
+    {
+      "path": "04_render/S01/EastEaves_0110.png",
+      "bytes": 4027462,
+      "shot": "S01",
+      "frame": 110
+    },
+    {
+      "path": "04_render/S01/EastEaves_0111.png",
+      "bytes": 4030445,
+      "shot": "S01",
+      "frame": 111
+    },
+    {
+      "path": "04_render/S01/EastEaves_0112.png",
+      "bytes": 4063462,
+      "shot": "S01",
+      "frame": 112
+    },
+    {
+      "path": "04_render/S01/EastEaves_0113.png",
+      "bytes": 4053878,
+      "shot": "S01",
+      "frame": 113
+    },
+    {
+      "path": "04_render/S01/EastEaves_0114.png",
+      "bytes": 4084959,
+      "shot": "S01",
+      "frame": 114
+    },
+    {
+      "path": "04_render/S01/EastEaves_0115.png",
+      "bytes": 4086923,
+      "shot": "S01",
+      "frame": 115
+    },
+    {
+      "path": "04_render/S01/EastEaves_0116.png",
+      "bytes": 4061887,
+      "shot": "S01",
+      "frame": 116
+    },
+    {
+      "path": "04_render/S01/EastEaves_0117.png",
+      "bytes": 4096251,
+      "shot": "S01",
+      "frame": 117
+    },
+    {
+      "path": "04_render/S01/EastEaves_0118.png",
+      "bytes": 4101245,
+      "shot": "S01",
+      "frame": 118
+    },
+    {
+      "path": "04_render/S01/EastEaves_0119.png",
+      "bytes": 4114455,
+      "shot": "S01",
+      "frame": 119
+    },
+    {
+      "path": "04_render/S01/EastEaves_0120.png",
+      "bytes": 4141817,
+      "shot": "S01",
+      "frame": 120
+    },
+    {
+      "path": "04_render/S01/EastEaves_0121.png",
+      "bytes": 4168928,
+      "shot": "S01",
+      "frame": 121
+    },
+    {
+      "path": "04_render/S01/EastEaves_0122.png",
+      "bytes": 4206567,
+      "shot": "S01",
+      "frame": 122
+    },
+    {
+      "path": "04_render/S01/EastEaves_0123.png",
+      "bytes": 4225390,
+      "shot": "S01",
+      "frame": 123
+    },
+    {
+      "path": "04_render/S01/EastEaves_0124.png",
+      "bytes": 4257446,
+      "shot": "S01",
+      "frame": 124
+    },
+    {
+      "path": "04_render/S01/EastEaves_0125.png",
+      "bytes": 4280798,
+      "shot": "S01",
+      "frame": 125
+    },
+    {
+      "path": "04_render/S01/EastEaves_0126.png",
+      "bytes": 4317357,
+      "shot": "S01",
+      "frame": 126
+    },
+    {
+      "path": "04_render/S01/EastEaves_0127.png",
+      "bytes": 4339188,
+      "shot": "S01",
+      "frame": 127
+    },
+    {
+      "path": "04_render/S01/EastEaves_0128.png",
+      "bytes": 4351922,
+      "shot": "S01",
+      "frame": 128
+    },
+    {
+      "path": "04_render/S01/EastEaves_0129.png",
+      "bytes": 4360139,
+      "shot": "S01",
+      "frame": 129
+    },
+    {
+      "path": "04_render/S01/EastEaves_0130.png",
+      "bytes": 4388676,
+      "shot": "S01",
+      "frame": 130
+    },
+    {
+      "path": "04_render/S01/EastEaves_0131.png",
+      "bytes": 4393985,
+      "shot": "S01",
+      "frame": 131
+    },
+    {
+      "path": "04_render/S01/EastEaves_0132.png",
+      "bytes": 4413012,
+      "shot": "S01",
+      "frame": 132
+    },
+    {
+      "path": "04_render/S01/EastEaves_0133.png",
+      "bytes": 4434585,
+      "shot": "S01",
+      "frame": 133
+    },
+    {
+      "path": "04_render/S01/EastEaves_0134.png",
+      "bytes": 4451688,
+      "shot": "S01",
+      "frame": 134
+    },
+    {
+      "path": "04_render/S01/EastEaves_0135.png",
+      "bytes": 4472288,
+      "shot": "S01",
+      "frame": 135
+    },
+    {
+      "path": "04_render/S01/EastEaves_0136.png",
+      "bytes": 4490512,
+      "shot": "S01",
+      "frame": 136
+    },
+    {
+      "path": "04_render/S01/EastEaves_0137.png",
+      "bytes": 4502421,
+      "shot": "S01",
+      "frame": 137
+    },
+    {
+      "path": "04_render/S01/EastEaves_0138.png",
+      "bytes": 4511895,
+      "shot": "S01",
+      "frame": 138
+    },
+    {
+      "path": "04_render/S01/EastEaves_0139.png",
+      "bytes": 4516337,
+      "shot": "S01",
+      "frame": 139
+    },
+    {
+      "path": "04_render/S01/EastEaves_0140.png",
+      "bytes": 4526376,
+      "shot": "S01",
+      "frame": 140
+    },
+    {
+      "path": "04_render/S01/EastEaves_0141.png",
+      "bytes": 4541918,
+      "shot": "S01",
+      "frame": 141
+    },
+    {
+      "path": "04_render/S01/EastEaves_0142.png",
+      "bytes": 4555130,
+      "shot": "S01",
+      "frame": 142
+    },
+    {
+      "path": "04_render/S01/EastEaves_0143.png",
+      "bytes": 4567497,
+      "shot": "S01",
+      "frame": 143
+    },
+    {
+      "path": "04_render/S01/EastEaves_0144.png",
+      "bytes": 4574812,
+      "shot": "S01",
+      "frame": 144
+    },
+    {
+      "path": "04_render/S01/EastEaves_0145.png",
+      "bytes": 4574230,
+      "shot": "S01",
+      "frame": 145
+    },
+    {
+      "path": "04_render/S01/EastEaves_0146.png",
+      "bytes": 4579637,
+      "shot": "S01",
+      "frame": 146
+    },
+    {
+      "path": "04_render/S01/EastEaves_0147.png",
+      "bytes": 4585151,
+      "shot": "S01",
+      "frame": 147
+    },
+    {
+      "path": "04_render/S01/EastEaves_0148.png",
+      "bytes": 4589323,
+      "shot": "S01",
+      "frame": 148
+    },
+    {
+      "path": "04_render/S01/EastEaves_0149.png",
+      "bytes": 4593423,
+      "shot": "S01",
+      "frame": 149
+    },
+    {
+      "path": "04_render/S01/EastEaves_0150.png",
+      "bytes": 4601097,
+      "shot": "S01",
+      "frame": 150
+    },
+    {
+      "path": "04_render/S01/EastEaves_0151.png",
+      "bytes": 4607616,
+      "shot": "S01",
+      "frame": 151
+    },
+    {
+      "path": "04_render/S01/EastEaves_0152.png",
+      "bytes": 4610506,
+      "shot": "S01",
+      "frame": 152
+    },
+    {
+      "path": "04_render/S01/EastEaves_0153.png",
+      "bytes": 4611873,
+      "shot": "S01",
+      "frame": 153
+    },
+    {
+      "path": "04_render/S01/EastEaves_0154.png",
+      "bytes": 4607826,
+      "shot": "S01",
+      "frame": 154
+    },
+    {
+      "path": "04_render/S01/EastEaves_0155.png",
+      "bytes": 4626696,
+      "shot": "S01",
+      "frame": 155
+    },
+    {
+      "path": "04_render/S02/EastEaves_0156.png",
+      "bytes": 4527502,
+      "shot": "S02",
+      "frame": 156
+    },
+    {
+      "path": "04_render/S02/EastEaves_0157.png",
+      "bytes": 4518688,
+      "shot": "S02",
+      "frame": 157
+    },
+    {
+      "path": "04_render/S02/EastEaves_0158.png",
+      "bytes": 4525770,
+      "shot": "S02",
+      "frame": 158
+    },
+    {
+      "path": "04_render/S02/EastEaves_0159.png",
+      "bytes": 4532269,
+      "shot": "S02",
+      "frame": 159
+    },
+    {
+      "path": "04_render/S02/EastEaves_0160.png",
+      "bytes": 4547647,
+      "shot": "S02",
+      "frame": 160
+    },
+    {
+      "path": "04_render/S02/EastEaves_0161.png",
+      "bytes": 4557617,
+      "shot": "S02",
+      "frame": 161
+    },
+    {
+      "path": "04_render/S02/EastEaves_0162.png",
+      "bytes": 4563563,
+      "shot": "S02",
+      "frame": 162
+    },
+    {
+      "path": "04_render/S02/EastEaves_0163.png",
+      "bytes": 4562337,
+      "shot": "S02",
+      "frame": 163
+    },
+    {
+      "path": "04_render/S02/EastEaves_0164.png",
+      "bytes": 4565009,
+      "shot": "S02",
+      "frame": 164
+    },
+    {
+      "path": "04_render/S02/EastEaves_0165.png",
+      "bytes": 4568643,
+      "shot": "S02",
+      "frame": 165
+    },
+    {
+      "path": "04_render/S02/EastEaves_0166.png",
+      "bytes": 4572164,
+      "shot": "S02",
+      "frame": 166
+    },
+    {
+      "path": "04_render/S02/EastEaves_0167.png",
+      "bytes": 4580306,
+      "shot": "S02",
+      "frame": 167
+    },
+    {
+      "path": "04_render/S02/EastEaves_0168.png",
+      "bytes": 4588977,
+      "shot": "S02",
+      "frame": 168
+    },
+    {
+      "path": "04_render/S02/EastEaves_0169.png",
+      "bytes": 4592199,
+      "shot": "S02",
+      "frame": 169
+    },
+    {
+      "path": "04_render/S02/EastEaves_0170.png",
+      "bytes": 4590338,
+      "shot": "S02",
+      "frame": 170
+    },
+    {
+      "path": "04_render/S02/EastEaves_0171.png",
+      "bytes": 4586085,
+      "shot": "S02",
+      "frame": 171
+    },
+    {
+      "path": "04_render/S02/EastEaves_0172.png",
+      "bytes": 4580941,
+      "shot": "S02",
+      "frame": 172
+    },
+    {
+      "path": "04_render/S02/EastEaves_0173.png",
+      "bytes": 4579545,
+      "shot": "S02",
+      "frame": 173
+    },
+    {
+      "path": "04_render/S02/EastEaves_0174.png",
+      "bytes": 4576852,
+      "shot": "S02",
+      "frame": 174
+    },
+    {
+      "path": "04_render/S02/EastEaves_0175.png",
+      "bytes": 4576598,
+      "shot": "S02",
+      "frame": 175
+    },
+    {
+      "path": "04_render/S02/EastEaves_0176.png",
+      "bytes": 4581769,
+      "shot": "S02",
+      "frame": 176
+    },
+    {
+      "path": "04_render/S02/EastEaves_0177.png",
+      "bytes": 4580443,
+      "shot": "S02",
+      "frame": 177
+    },
+    {
+      "path": "04_render/S02/EastEaves_0178.png",
+      "bytes": 4577628,
+      "shot": "S02",
+      "frame": 178
+    },
+    {
+      "path": "04_render/S02/EastEaves_0179.png",
+      "bytes": 4574092,
+      "shot": "S02",
+      "frame": 179
+    },
+    {
+      "path": "04_render/S02/EastEaves_0180.png",
+      "bytes": 4570507,
+      "shot": "S02",
+      "frame": 180
+    },
+    {
+      "path": "04_render/S02/EastEaves_0181.png",
+      "bytes": 4566986,
+      "shot": "S02",
+      "frame": 181
+    },
+    {
+      "path": "04_render/S02/EastEaves_0182.png",
+      "bytes": 4564662,
+      "shot": "S02",
+      "frame": 182
+    },
+    {
+      "path": "04_render/S02/EastEaves_0183.png",
+      "bytes": 4563844,
+      "shot": "S02",
+      "frame": 183
+    },
+    {
+      "path": "04_render/S02/EastEaves_0184.png",
+      "bytes": 4562973,
+      "shot": "S02",
+      "frame": 184
+    },
+    {
+      "path": "04_render/S02/EastEaves_0185.png",
+      "bytes": 4565355,
+      "shot": "S02",
+      "frame": 185
+    },
+    {
+      "path": "04_render/S02/EastEaves_0186.png",
+      "bytes": 4562101,
+      "shot": "S02",
+      "frame": 186
+    },
+    {
+      "path": "04_render/S02/EastEaves_0187.png",
+      "bytes": 4553246,
+      "shot": "S02",
+      "frame": 187
+    },
+    {
+      "path": "04_render/S02/EastEaves_0188.png",
+      "bytes": 4545847,
+      "shot": "S02",
+      "frame": 188
+    },
+    {
+      "path": "04_render/S02/EastEaves_0189.png",
+      "bytes": 4538914,
+      "shot": "S02",
+      "frame": 189
+    },
+    {
+      "path": "04_render/S02/EastEaves_0190.png",
+      "bytes": 4534536,
+      "shot": "S02",
+      "frame": 190
+    },
+    {
+      "path": "04_render/S02/EastEaves_0191.png",
+      "bytes": 4531030,
+      "shot": "S02",
+      "frame": 191
+    },
+    {
+      "path": "04_render/S02/EastEaves_0192.png",
+      "bytes": 4529804,
+      "shot": "S02",
+      "frame": 192
+    },
+    {
+      "path": "04_render/S02/EastEaves_0193.png",
+      "bytes": 4526012,
+      "shot": "S02",
+      "frame": 193
+    },
+    {
+      "path": "04_render/S02/EastEaves_0194.png",
+      "bytes": 4522511,
+      "shot": "S02",
+      "frame": 194
+    },
+    {
+      "path": "04_render/S02/EastEaves_0195.png",
+      "bytes": 4513135,
+      "shot": "S02",
+      "frame": 195
+    },
+    {
+      "path": "04_render/S02/EastEaves_0196.png",
+      "bytes": 4507275,
+      "shot": "S02",
+      "frame": 196
+    },
+    {
+      "path": "04_render/S02/EastEaves_0197.png",
+      "bytes": 4502177,
+      "shot": "S02",
+      "frame": 197
+    },
+    {
+      "path": "04_render/S02/EastEaves_0198.png",
+      "bytes": 4498997,
+      "shot": "S02",
+      "frame": 198
+    },
+    {
+      "path": "04_render/S02/EastEaves_0199.png",
+      "bytes": 4498620,
+      "shot": "S02",
+      "frame": 199
+    },
+    {
+      "path": "04_render/S02/EastEaves_0200.png",
+      "bytes": 4499349,
+      "shot": "S02",
+      "frame": 200
+    },
+    {
+      "path": "04_render/S02/EastEaves_0201.png",
+      "bytes": 4491965,
+      "shot": "S02",
+      "frame": 201
+    },
+    {
+      "path": "04_render/S02/EastEaves_0202.png",
+      "bytes": 4489296,
+      "shot": "S02",
+      "frame": 202
+    },
+    {
+      "path": "04_render/S02/EastEaves_0203.png",
+      "bytes": 4482561,
+      "shot": "S02",
+      "frame": 203
+    },
+    {
+      "path": "04_render/S02/EastEaves_0204.png",
+      "bytes": 4478440,
+      "shot": "S02",
+      "frame": 204
+    },
+    {
+      "path": "04_render/S02/EastEaves_0205.png",
+      "bytes": 4475850,
+      "shot": "S02",
+      "frame": 205
+    },
+    {
+      "path": "04_render/S02/EastEaves_0206.png",
+      "bytes": 4473162,
+      "shot": "S02",
+      "frame": 206
+    },
+    {
+      "path": "04_render/S02/EastEaves_0207.png",
+      "bytes": 4474474,
+      "shot": "S02",
+      "frame": 207
+    },
+    {
+      "path": "04_render/S02/EastEaves_0208.png",
+      "bytes": 4476188,
+      "shot": "S02",
+      "frame": 208
+    },
+    {
+      "path": "04_render/S02/EastEaves_0209.png",
+      "bytes": 4482359,
+      "shot": "S02",
+      "frame": 209
+    },
+    {
+      "path": "04_render/S02/EastEaves_0210.png",
+      "bytes": 4495156,
+      "shot": "S02",
+      "frame": 210
+    },
+    {
+      "path": "04_render/S02/EastEaves_0211.png",
+      "bytes": 4502490,
+      "shot": "S02",
+      "frame": 211
+    },
+    {
+      "path": "04_render/S02/EastEaves_0212.png",
+      "bytes": 4507643,
+      "shot": "S02",
+      "frame": 212
+    },
+    {
+      "path": "04_render/S02/EastEaves_0213.png",
+      "bytes": 4509615,
+      "shot": "S02",
+      "frame": 213
+    },
+    {
+      "path": "04_render/S02/EastEaves_0214.png",
+      "bytes": 4512043,
+      "shot": "S02",
+      "frame": 214
+    },
+    {
+      "path": "04_render/S02/EastEaves_0215.png",
+      "bytes": 4511111,
+      "shot": "S02",
+      "frame": 215
+    },
+    {
+      "path": "04_render/S02/EastEaves_0216.png",
+      "bytes": 4509085,
+      "shot": "S02",
+      "frame": 216
+    },
+    {
+      "path": "04_render/S02/EastEaves_0217.png",
+      "bytes": 4509777,
+      "shot": "S02",
+      "frame": 217
+    },
+    {
+      "path": "04_render/S02/EastEaves_0218.png",
+      "bytes": 4508449,
+      "shot": "S02",
+      "frame": 218
+    },
+    {
+      "path": "04_render/S02/EastEaves_0219.png",
+      "bytes": 4505983,
+      "shot": "S02",
+      "frame": 219
+    },
+    {
+      "path": "04_render/S02/EastEaves_0220.png",
+      "bytes": 4502177,
+      "shot": "S02",
+      "frame": 220
+    },
+    {
+      "path": "04_render/S02/EastEaves_0221.png",
+      "bytes": 4498818,
+      "shot": "S02",
+      "frame": 221
+    },
+    {
+      "path": "04_render/S02/EastEaves_0222.png",
+      "bytes": 4493079,
+      "shot": "S02",
+      "frame": 222
+    },
+    {
+      "path": "04_render/S02/EastEaves_0223.png",
+      "bytes": 4486895,
+      "shot": "S02",
+      "frame": 223
+    },
+    {
+      "path": "04_render/S02/EastEaves_0224.png",
+      "bytes": 4479551,
+      "shot": "S02",
+      "frame": 224
+    },
+    {
+      "path": "04_render/S02/EastEaves_0225.png",
+      "bytes": 4473782,
+      "shot": "S02",
+      "frame": 225
+    },
+    {
+      "path": "04_render/S02/EastEaves_0226.png",
+      "bytes": 4478035,
+      "shot": "S02",
+      "frame": 226
+    },
+    {
+      "path": "04_render/S02/EastEaves_0227.png",
+      "bytes": 4479771,
+      "shot": "S02",
+      "frame": 227
+    },
+    {
+      "path": "04_render/S02/EastEaves_0228.png",
+      "bytes": 4484678,
+      "shot": "S02",
+      "frame": 228
+    },
+    {
+      "path": "04_render/S02/EastEaves_0229.png",
+      "bytes": 4485976,
+      "shot": "S02",
+      "frame": 229
+    },
+    {
+      "path": "04_render/S02/EastEaves_0230.png",
+      "bytes": 4486902,
+      "shot": "S02",
+      "frame": 230
+    },
+    {
+      "path": "04_render/S02/EastEaves_0231.png",
+      "bytes": 4488647,
+      "shot": "S02",
+      "frame": 231
+    },
+    {
+      "path": "04_render/S02/EastEaves_0232.png",
+      "bytes": 4490763,
+      "shot": "S02",
+      "frame": 232
+    },
+    {
+      "path": "04_render/S02/EastEaves_0233.png",
+      "bytes": 4491122,
+      "shot": "S02",
+      "frame": 233
+    },
+    {
+      "path": "04_render/S02/EastEaves_0234.png",
+      "bytes": 4494550,
+      "shot": "S02",
+      "frame": 234
+    },
+    {
+      "path": "04_render/S02/EastEaves_0235.png",
+      "bytes": 4497411,
+      "shot": "S02",
+      "frame": 235
+    },
+    {
+      "path": "04_render/S02/EastEaves_0236.png",
+      "bytes": 4497733,
+      "shot": "S02",
+      "frame": 236
+    },
+    {
+      "path": "04_render/S02/EastEaves_0237.png",
+      "bytes": 4501908,
+      "shot": "S02",
+      "frame": 237
+    },
+    {
+      "path": "04_render/S02/EastEaves_0238.png",
+      "bytes": 4504372,
+      "shot": "S02",
+      "frame": 238
+    },
+    {
+      "path": "04_render/S02/EastEaves_0239.png",
+      "bytes": 4508023,
+      "shot": "S02",
+      "frame": 239
+    },
+    {
+      "path": "04_render/S02/EastEaves_0240.png",
+      "bytes": 4512541,
+      "shot": "S02",
+      "frame": 240
+    },
+    {
+      "path": "04_render/S02/EastEaves_0241.png",
+      "bytes": 4513375,
+      "shot": "S02",
+      "frame": 241
+    },
+    {
+      "path": "04_render/S02/EastEaves_0242.png",
+      "bytes": 4517071,
+      "shot": "S02",
+      "frame": 242
+    },
+    {
+      "path": "04_render/S02/EastEaves_0243.png",
+      "bytes": 4519251,
+      "shot": "S02",
+      "frame": 243
+    },
+    {
+      "path": "04_render/S02/EastEaves_0244.png",
+      "bytes": 4522719,
+      "shot": "S02",
+      "frame": 244
+    },
+    {
+      "path": "04_render/S02/EastEaves_0245.png",
+      "bytes": 4518616,
+      "shot": "S02",
+      "frame": 245
+    },
+    {
+      "path": "04_render/S02/EastEaves_0246.png",
+      "bytes": 4516030,
+      "shot": "S02",
+      "frame": 246
+    },
+    {
+      "path": "04_render/S02/EastEaves_0247.png",
+      "bytes": 4517031,
+      "shot": "S02",
+      "frame": 247
+    },
+    {
+      "path": "04_render/S02/EastEaves_0248.png",
+      "bytes": 4512488,
+      "shot": "S02",
+      "frame": 248
+    },
+    {
+      "path": "04_render/S02/EastEaves_0249.png",
+      "bytes": 4508071,
+      "shot": "S02",
+      "frame": 249
+    },
+    {
+      "path": "04_render/S02/EastEaves_0250.png",
+      "bytes": 4500944,
+      "shot": "S02",
+      "frame": 250
+    },
+    {
+      "path": "04_render/S02/EastEaves_0251.png",
+      "bytes": 4492570,
+      "shot": "S02",
+      "frame": 251
+    },
+    {
+      "path": "04_render/S02/EastEaves_0252.png",
+      "bytes": 4485069,
+      "shot": "S02",
+      "frame": 252
+    },
+    {
+      "path": "04_render/S02/EastEaves_0253.png",
+      "bytes": 4483260,
+      "shot": "S02",
+      "frame": 253
+    },
+    {
+      "path": "04_render/S02/EastEaves_0254.png",
+      "bytes": 4483248,
+      "shot": "S02",
+      "frame": 254
+    },
+    {
+      "path": "04_render/S02/EastEaves_0255.png",
+      "bytes": 4485638,
+      "shot": "S02",
+      "frame": 255
+    },
+    {
+      "path": "04_render/S02/EastEaves_0256.png",
+      "bytes": 4492171,
+      "shot": "S02",
+      "frame": 256
+    },
+    {
+      "path": "04_render/S02/EastEaves_0257.png",
+      "bytes": 4491678,
+      "shot": "S02",
+      "frame": 257
+    },
+    {
+      "path": "04_render/S02/EastEaves_0258.png",
+      "bytes": 4491696,
+      "shot": "S02",
+      "frame": 258
+    },
+    {
+      "path": "04_render/S02/EastEaves_0259.png",
+      "bytes": 4493841,
+      "shot": "S02",
+      "frame": 259
+    },
+    {
+      "path": "04_render/S02/EastEaves_0260.png",
+      "bytes": 4496854,
+      "shot": "S02",
+      "frame": 260
+    },
+    {
+      "path": "04_render/S02/EastEaves_0261.png",
+      "bytes": 4499367,
+      "shot": "S02",
+      "frame": 261
+    },
+    {
+      "path": "04_render/S02/EastEaves_0262.png",
+      "bytes": 4501755,
+      "shot": "S02",
+      "frame": 262
+    },
+    {
+      "path": "04_render/S02/EastEaves_0263.png",
+      "bytes": 4505416,
+      "shot": "S02",
+      "frame": 263
+    },
+    {
+      "path": "04_render/S02/EastEaves_0264.png",
+      "bytes": 4509993,
+      "shot": "S02",
+      "frame": 264
+    },
+    {
+      "path": "04_render/S02/EastEaves_0265.png",
+      "bytes": 4512097,
+      "shot": "S02",
+      "frame": 265
+    },
+    {
+      "path": "04_render/S02/EastEaves_0266.png",
+      "bytes": 4513487,
+      "shot": "S02",
+      "frame": 266
+    },
+    {
+      "path": "04_render/S02/EastEaves_0267.png",
+      "bytes": 4518956,
+      "shot": "S02",
+      "frame": 267
+    },
+    {
+      "path": "04_render/S02/EastEaves_0268.png",
+      "bytes": 4520765,
+      "shot": "S02",
+      "frame": 268
+    },
+    {
+      "path": "04_render/S02/EastEaves_0269.png",
+      "bytes": 4521661,
+      "shot": "S02",
+      "frame": 269
+    },
+    {
+      "path": "04_render/S02/EastEaves_0270.png",
+      "bytes": 4520431,
+      "shot": "S02",
+      "frame": 270
+    },
+    {
+      "path": "04_render/S02/EastEaves_0271.png",
+      "bytes": 4525451,
+      "shot": "S02",
+      "frame": 271
+    },
+    {
+      "path": "04_render/S02/EastEaves_0272.png",
+      "bytes": 4531074,
+      "shot": "S02",
+      "frame": 272
+    },
+    {
+      "path": "04_render/S02/EastEaves_0273.png",
+      "bytes": 4535202,
+      "shot": "S02",
+      "frame": 273
+    },
+    {
+      "path": "04_render/S02/EastEaves_0274.png",
+      "bytes": 4537986,
+      "shot": "S02",
+      "frame": 274
+    },
+    {
+      "path": "04_render/S02/EastEaves_0275.png",
+      "bytes": 4541874,
+      "shot": "S02",
+      "frame": 275
+    },
+    {
+      "path": "04_render/S02/EastEaves_0276.png",
+      "bytes": 4549100,
+      "shot": "S02",
+      "frame": 276
+    },
+    {
+      "path": "04_render/S02/EastEaves_0277.png",
+      "bytes": 4554184,
+      "shot": "S02",
+      "frame": 277
+    },
+    {
+      "path": "04_render/S02/EastEaves_0278.png",
+      "bytes": 4557762,
+      "shot": "S02",
+      "frame": 278
+    },
+    {
+      "path": "04_render/S02/EastEaves_0279.png",
+      "bytes": 4560813,
+      "shot": "S02",
+      "frame": 279
+    },
+    {
+      "path": "04_render/S02/EastEaves_0280.png",
+      "bytes": 4564999,
+      "shot": "S02",
+      "frame": 280
+    },
+    {
+      "path": "04_render/S02/EastEaves_0281.png",
+      "bytes": 4573690,
+      "shot": "S02",
+      "frame": 281
+    },
+    {
+      "path": "04_render/S02/EastEaves_0282.png",
+      "bytes": 4576000,
+      "shot": "S02",
+      "frame": 282
+    },
+    {
+      "path": "04_render/S02/EastEaves_0283.png",
+      "bytes": 4579486,
+      "shot": "S02",
+      "frame": 283
+    },
+    {
+      "path": "04_render/S02/EastEaves_0284.png",
+      "bytes": 4579581,
+      "shot": "S02",
+      "frame": 284
+    },
+    {
+      "path": "04_render/S02/EastEaves_0285.png",
+      "bytes": 4582516,
+      "shot": "S02",
+      "frame": 285
+    },
+    {
+      "path": "04_render/S02/EastEaves_0286.png",
+      "bytes": 4580729,
+      "shot": "S02",
+      "frame": 286
+    },
+    {
+      "path": "04_render/S02/EastEaves_0287.png",
+      "bytes": 4581973,
+      "shot": "S02",
+      "frame": 287
+    },
+    {
+      "path": "04_render/S02/EastEaves_0288.png",
+      "bytes": 4606046,
+      "shot": "S02",
+      "frame": 288
+    },
+    {
+      "path": "04_render/S03/EastEaves_0289.png",
+      "bytes": 4328299,
+      "shot": "S03",
+      "frame": 289
+    },
+    {
+      "path": "04_render/S03/EastEaves_0290.png",
+      "bytes": 4323181,
+      "shot": "S03",
+      "frame": 290
+    },
+    {
+      "path": "04_render/S03/EastEaves_0291.png",
+      "bytes": 4307632,
+      "shot": "S03",
+      "frame": 291
+    },
+    {
+      "path": "04_render/S03/EastEaves_0292.png",
+      "bytes": 4294528,
+      "shot": "S03",
+      "frame": 292
+    },
+    {
+      "path": "04_render/S03/EastEaves_0293.png",
+      "bytes": 4287579,
+      "shot": "S03",
+      "frame": 293
+    },
+    {
+      "path": "04_render/S03/EastEaves_0294.png",
+      "bytes": 4283925,
+      "shot": "S03",
+      "frame": 294
+    },
+    {
+      "path": "04_render/S03/EastEaves_0295.png",
+      "bytes": 4270973,
+      "shot": "S03",
+      "frame": 295
+    },
+    {
+      "path": "04_render/S03/EastEaves_0296.png",
+      "bytes": 4255320,
+      "shot": "S03",
+      "frame": 296
+    },
+    {
+      "path": "04_render/S03/EastEaves_0297.png",
+      "bytes": 4251417,
+      "shot": "S03",
+      "frame": 297
+    },
+    {
+      "path": "04_render/S03/EastEaves_0298.png",
+      "bytes": 4245856,
+      "shot": "S03",
+      "frame": 298
+    },
+    {
+      "path": "04_render/S03/EastEaves_0299.png",
+      "bytes": 4238645,
+      "shot": "S03",
+      "frame": 299
+    },
+    {
+      "path": "04_render/S03/EastEaves_0300.png",
+      "bytes": 4234021,
+      "shot": "S03",
+      "frame": 300
+    },
+    {
+      "path": "04_render/S03/EastEaves_0301.png",
+      "bytes": 4222025,
+      "shot": "S03",
+      "frame": 301
+    },
+    {
+      "path": "04_render/S03/EastEaves_0302.png",
+      "bytes": 4231976,
+      "shot": "S03",
+      "frame": 302
+    },
+    {
+      "path": "04_render/S03/EastEaves_0303.png",
+      "bytes": 4226815,
+      "shot": "S03",
+      "frame": 303
+    },
+    {
+      "path": "04_render/S03/EastEaves_0304.png",
+      "bytes": 4225899,
+      "shot": "S03",
+      "frame": 304
+    },
+    {
+      "path": "04_render/S03/EastEaves_0305.png",
+      "bytes": 4238476,
+      "shot": "S03",
+      "frame": 305
+    },
+    {
+      "path": "04_render/S03/EastEaves_0306.png",
+      "bytes": 4244075,
+      "shot": "S03",
+      "frame": 306
+    },
+    {
+      "path": "04_render/S03/EastEaves_0307.png",
+      "bytes": 4257235,
+      "shot": "S03",
+      "frame": 307
+    },
+    {
+      "path": "04_render/S03/EastEaves_0308.png",
+      "bytes": 4261905,
+      "shot": "S03",
+      "frame": 308
+    },
+    {
+      "path": "04_render/S03/EastEaves_0309.png",
+      "bytes": 4269038,
+      "shot": "S03",
+      "frame": 309
+    },
+    {
+      "path": "04_render/S03/EastEaves_0310.png",
+      "bytes": 4289188,
+      "shot": "S03",
+      "frame": 310
+    },
+    {
+      "path": "04_render/S03/EastEaves_0311.png",
+      "bytes": 4302894,
+      "shot": "S03",
+      "frame": 311
+    },
+    {
+      "path": "04_render/S03/EastEaves_0312.png",
+      "bytes": 4325737,
+      "shot": "S03",
+      "frame": 312
+    },
+    {
+      "path": "04_render/S03/EastEaves_0313.png",
+      "bytes": 4343109,
+      "shot": "S03",
+      "frame": 313
+    },
+    {
+      "path": "04_render/S03/EastEaves_0314.png",
+      "bytes": 4365144,
+      "shot": "S03",
+      "frame": 314
+    },
+    {
+      "path": "04_render/S03/EastEaves_0315.png",
+      "bytes": 4390599,
+      "shot": "S03",
+      "frame": 315
+    },
+    {
+      "path": "04_render/S03/EastEaves_0316.png",
+      "bytes": 4419160,
+      "shot": "S03",
+      "frame": 316
+    },
+    {
+      "path": "04_render/S03/EastEaves_0317.png",
+      "bytes": 4444030,
+      "shot": "S03",
+      "frame": 317
+    },
+    {
+      "path": "04_render/S03/EastEaves_0318.png",
+      "bytes": 4472952,
+      "shot": "S03",
+      "frame": 318
+    },
+    {
+      "path": "04_render/S03/EastEaves_0319.png",
+      "bytes": 4501649,
+      "shot": "S03",
+      "frame": 319
+    },
+    {
+      "path": "04_render/S03/EastEaves_0320.png",
+      "bytes": 4528605,
+      "shot": "S03",
+      "frame": 320
+    },
+    {
+      "path": "04_render/S03/EastEaves_0321.png",
+      "bytes": 4543980,
+      "shot": "S03",
+      "frame": 321
+    },
+    {
+      "path": "04_render/S03/EastEaves_0322.png",
+      "bytes": 4549511,
+      "shot": "S03",
+      "frame": 322
+    },
+    {
+      "path": "04_render/S03/EastEaves_0323.png",
+      "bytes": 4554274,
+      "shot": "S03",
+      "frame": 323
+    },
+    {
+      "path": "04_render/S03/EastEaves_0324.png",
+      "bytes": 4554174,
+      "shot": "S03",
+      "frame": 324
+    },
+    {
+      "path": "04_render/S03/EastEaves_0325.png",
+      "bytes": 4553010,
+      "shot": "S03",
+      "frame": 325
+    },
+    {
+      "path": "04_render/S03/EastEaves_0326.png",
+      "bytes": 4551072,
+      "shot": "S03",
+      "frame": 326
+    },
+    {
+      "path": "04_render/S03/EastEaves_0327.png",
+      "bytes": 4552466,
+      "shot": "S03",
+      "frame": 327
+    },
+    {
+      "path": "04_render/S03/EastEaves_0328.png",
+      "bytes": 4557267,
+      "shot": "S03",
+      "frame": 328
+    },
+    {
+      "path": "04_render/S03/EastEaves_0329.png",
+      "bytes": 4553000,
+      "shot": "S03",
+      "frame": 329
+    },
+    {
+      "path": "04_render/S03/EastEaves_0330.png",
+      "bytes": 4545889,
+      "shot": "S03",
+      "frame": 330
+    },
+    {
+      "path": "04_render/S03/EastEaves_0331.png",
+      "bytes": 4541468,
+      "shot": "S03",
+      "frame": 331
+    },
+    {
+      "path": "04_render/S03/EastEaves_0332.png",
+      "bytes": 4537065,
+      "shot": "S03",
+      "frame": 332
+    },
+    {
+      "path": "04_render/S03/EastEaves_0333.png",
+      "bytes": 4533501,
+      "shot": "S03",
+      "frame": 333
+    },
+    {
+      "path": "04_render/S03/EastEaves_0334.png",
+      "bytes": 4533145,
+      "shot": "S03",
+      "frame": 334
+    },
+    {
+      "path": "04_render/S03/EastEaves_0335.png",
+      "bytes": 4537711,
+      "shot": "S03",
+      "frame": 335
+    },
+    {
+      "path": "04_render/S03/EastEaves_0336.png",
+      "bytes": 4544745,
+      "shot": "S03",
+      "frame": 336
+    },
+    {
+      "path": "04_render/S03/EastEaves_0337.png",
+      "bytes": 4547576,
+      "shot": "S03",
+      "frame": 337
+    },
+    {
+      "path": "04_render/S03/EastEaves_0338.png",
+      "bytes": 4544130,
+      "shot": "S03",
+      "frame": 338
+    },
+    {
+      "path": "04_render/S03/EastEaves_0339.png",
+      "bytes": 4542948,
+      "shot": "S03",
+      "frame": 339
+    },
+    {
+      "path": "04_render/S03/EastEaves_0340.png",
+      "bytes": 4544209,
+      "shot": "S03",
+      "frame": 340
+    },
+    {
+      "path": "04_render/S03/EastEaves_0341.png",
+      "bytes": 4536465,
+      "shot": "S03",
+      "frame": 341
+    },
+    {
+      "path": "04_render/S03/EastEaves_0342.png",
+      "bytes": 4540233,
+      "shot": "S03",
+      "frame": 342
+    },
+    {
+      "path": "04_render/S03/EastEaves_0343.png",
+      "bytes": 4543038,
+      "shot": "S03",
+      "frame": 343
+    },
+    {
+      "path": "04_render/S03/EastEaves_0344.png",
+      "bytes": 4542067,
+      "shot": "S03",
+      "frame": 344
+    },
+    {
+      "path": "04_render/S03/EastEaves_0345.png",
+      "bytes": 4537733,
+      "shot": "S03",
+      "frame": 345
+    },
+    {
+      "path": "04_render/S03/EastEaves_0346.png",
+      "bytes": 4538029,
+      "shot": "S03",
+      "frame": 346
+    },
+    {
+      "path": "04_render/S03/EastEaves_0347.png",
+      "bytes": 4525016,
+      "shot": "S03",
+      "frame": 347
+    },
+    {
+      "path": "04_render/S03/EastEaves_0348.png",
+      "bytes": 4516164,
+      "shot": "S03",
+      "frame": 348
+    },
+    {
+      "path": "04_render/S03/EastEaves_0349.png",
+      "bytes": 4495064,
+      "shot": "S03",
+      "frame": 349
+    },
+    {
+      "path": "04_render/S03/EastEaves_0350.png",
+      "bytes": 4497579,
+      "shot": "S03",
+      "frame": 350
+    },
+    {
+      "path": "04_render/S03/EastEaves_0351.png",
+      "bytes": 4492762,
+      "shot": "S03",
+      "frame": 351
+    },
+    {
+      "path": "04_render/S03/EastEaves_0352.png",
+      "bytes": 4498890,
+      "shot": "S03",
+      "frame": 352
+    },
+    {
+      "path": "04_render/S03/EastEaves_0353.png",
+      "bytes": 4493285,
+      "shot": "S03",
+      "frame": 353
+    },
+    {
+      "path": "04_render/S03/EastEaves_0354.png",
+      "bytes": 4490698,
+      "shot": "S03",
+      "frame": 354
+    },
+    {
+      "path": "04_render/S03/EastEaves_0355.png",
+      "bytes": 4483250,
+      "shot": "S03",
+      "frame": 355
+    },
+    {
+      "path": "04_render/S03/EastEaves_0356.png",
+      "bytes": 4484971,
+      "shot": "S03",
+      "frame": 356
+    },
+    {
+      "path": "04_render/S03/EastEaves_0357.png",
+      "bytes": 4477536,
+      "shot": "S03",
+      "frame": 357
+    },
+    {
+      "path": "04_render/S03/EastEaves_0358.png",
+      "bytes": 4472740,
+      "shot": "S03",
+      "frame": 358
+    },
+    {
+      "path": "04_render/S03/EastEaves_0359.png",
+      "bytes": 4464054,
+      "shot": "S03",
+      "frame": 359
+    },
+    {
+      "path": "04_render/S03/EastEaves_0360.png",
+      "bytes": 4457542,
+      "shot": "S03",
+      "frame": 360
+    },
+    {
+      "path": "04_render/S03/EastEaves_0361.png",
+      "bytes": 4450639,
+      "shot": "S03",
+      "frame": 361
+    },
+    {
+      "path": "04_render/S03/EastEaves_0362.png",
+      "bytes": 4436907,
+      "shot": "S03",
+      "frame": 362
+    },
+    {
+      "path": "04_render/S03/EastEaves_0363.png",
+      "bytes": 4411578,
+      "shot": "S03",
+      "frame": 363
+    },
+    {
+      "path": "04_render/S03/EastEaves_0364.png",
+      "bytes": 4394356,
+      "shot": "S03",
+      "frame": 364
+    },
+    {
+      "path": "04_render/S03/EastEaves_0365.png",
+      "bytes": 4391084,
+      "shot": "S03",
+      "frame": 365
+    },
+    {
+      "path": "04_render/S03/EastEaves_0366.png",
+      "bytes": 4374808,
+      "shot": "S03",
+      "frame": 366
+    },
+    {
+      "path": "04_render/S03/EastEaves_0367.png",
+      "bytes": 4366445,
+      "shot": "S03",
+      "frame": 367
+    },
+    {
+      "path": "04_render/S03/EastEaves_0368.png",
+      "bytes": 4352125,
+      "shot": "S03",
+      "frame": 368
+    },
+    {
+      "path": "04_render/S03/EastEaves_0369.png",
+      "bytes": 4331355,
+      "shot": "S03",
+      "frame": 369
+    },
+    {
+      "path": "04_render/S03/EastEaves_0370.png",
+      "bytes": 4321218,
+      "shot": "S03",
+      "frame": 370
+    },
+    {
+      "path": "04_render/S03/EastEaves_0371.png",
+      "bytes": 4317755,
+      "shot": "S03",
+      "frame": 371
+    },
+    {
+      "path": "04_render/S03/EastEaves_0372.png",
+      "bytes": 4322680,
+      "shot": "S03",
+      "frame": 372
+    },
+    {
+      "path": "04_render/S03/EastEaves_0373.png",
+      "bytes": 4335592,
+      "shot": "S03",
+      "frame": 373
+    },
+    {
+      "path": "04_render/S03/EastEaves_0374.png",
+      "bytes": 4351115,
+      "shot": "S03",
+      "frame": 374
+    },
+    {
+      "path": "04_render/S03/EastEaves_0375.png",
+      "bytes": 4354376,
+      "shot": "S03",
+      "frame": 375
+    },
+    {
+      "path": "04_render/S03/EastEaves_0376.png",
+      "bytes": 4366548,
+      "shot": "S03",
+      "frame": 376
+    },
+    {
+      "path": "04_render/S03/EastEaves_0377.png",
+      "bytes": 4377379,
+      "shot": "S03",
+      "frame": 377
+    },
+    {
+      "path": "04_render/S03/EastEaves_0378.png",
+      "bytes": 4387178,
+      "shot": "S03",
+      "frame": 378
+    },
+    {
+      "path": "04_render/S03/EastEaves_0379.png",
+      "bytes": 4396529,
+      "shot": "S03",
+      "frame": 379
+    },
+    {
+      "path": "04_render/S03/EastEaves_0380.png",
+      "bytes": 4403684,
+      "shot": "S03",
+      "frame": 380
+    },
+    {
+      "path": "04_render/S03/EastEaves_0381.png",
+      "bytes": 4410394,
+      "shot": "S03",
+      "frame": 381
+    },
+    {
+      "path": "04_render/S03/EastEaves_0382.png",
+      "bytes": 4416526,
+      "shot": "S03",
+      "frame": 382
+    },
+    {
+      "path": "04_render/S03/EastEaves_0383.png",
+      "bytes": 4420170,
+      "shot": "S03",
+      "frame": 383
+    },
+    {
+      "path": "04_render/S03/EastEaves_0384.png",
+      "bytes": 4420590,
+      "shot": "S03",
+      "frame": 384
+    },
+    {
+      "path": "04_render/S03/EastEaves_0385.png",
+      "bytes": 4429808,
+      "shot": "S03",
+      "frame": 385
+    },
+    {
+      "path": "04_render/S03/EastEaves_0386.png",
+      "bytes": 4443352,
+      "shot": "S03",
+      "frame": 386
+    },
+    {
+      "path": "04_render/S03/EastEaves_0387.png",
+      "bytes": 4463533,
+      "shot": "S03",
+      "frame": 387
+    },
+    {
+      "path": "04_render/S03/EastEaves_0388.png",
+      "bytes": 4478760,
+      "shot": "S03",
+      "frame": 388
+    },
+    {
+      "path": "04_render/S03/EastEaves_0389.png",
+      "bytes": 4474354,
+      "shot": "S03",
+      "frame": 389
+    },
+    {
+      "path": "04_render/S03/EastEaves_0390.png",
+      "bytes": 4482879,
+      "shot": "S03",
+      "frame": 390
+    },
+    {
+      "path": "04_render/S03/EastEaves_0391.png",
+      "bytes": 4491515,
+      "shot": "S03",
+      "frame": 391
+    },
+    {
+      "path": "04_render/S03/EastEaves_0392.png",
+      "bytes": 4497414,
+      "shot": "S03",
+      "frame": 392
+    },
+    {
+      "path": "04_render/S03/EastEaves_0393.png",
+      "bytes": 4496147,
+      "shot": "S03",
+      "frame": 393
+    },
+    {
+      "path": "04_render/S03/EastEaves_0394.png",
+      "bytes": 4497751,
+      "shot": "S03",
+      "frame": 394
+    },
+    {
+      "path": "04_render/S03/EastEaves_0395.png",
+      "bytes": 4495220,
+      "shot": "S03",
+      "frame": 395
+    },
+    {
+      "path": "04_render/S03/EastEaves_0396.png",
+      "bytes": 4504174,
+      "shot": "S03",
+      "frame": 396
+    },
+    {
+      "path": "04_render/S03/EastEaves_0397.png",
+      "bytes": 4505329,
+      "shot": "S03",
+      "frame": 397
+    },
+    {
+      "path": "04_render/S03/EastEaves_0398.png",
+      "bytes": 4504162,
+      "shot": "S03",
+      "frame": 398
+    },
+    {
+      "path": "04_render/S03/EastEaves_0399.png",
+      "bytes": 4502132,
+      "shot": "S03",
+      "frame": 399
+    },
+    {
+      "path": "04_render/S03/EastEaves_0400.png",
+      "bytes": 4501157,
+      "shot": "S03",
+      "frame": 400
+    },
+    {
+      "path": "04_render/S03/EastEaves_0401.png",
+      "bytes": 4497351,
+      "shot": "S03",
+      "frame": 401
+    },
+    {
+      "path": "04_render/S03/EastEaves_0402.png",
+      "bytes": 4492961,
+      "shot": "S03",
+      "frame": 402
+    },
+    {
+      "path": "04_render/S03/EastEaves_0403.png",
+      "bytes": 4482026,
+      "shot": "S03",
+      "frame": 403
+    },
+    {
+      "path": "04_render/S03/EastEaves_0404.png",
+      "bytes": 4489725,
+      "shot": "S03",
+      "frame": 404
+    },
+    {
+      "path": "04_render/S03/EastEaves_0405.png",
+      "bytes": 4487628,
+      "shot": "S03",
+      "frame": 405
+    },
+    {
+      "path": "04_render/S03/EastEaves_0406.png",
+      "bytes": 4485478,
+      "shot": "S03",
+      "frame": 406
+    },
+    {
+      "path": "04_render/S03/EastEaves_0407.png",
+      "bytes": 4477219,
+      "shot": "S03",
+      "frame": 407
+    },
+    {
+      "path": "04_render/S03/EastEaves_0408.png",
+      "bytes": 4479312,
+      "shot": "S03",
+      "frame": 408
+    },
+    {
+      "path": "04_render/S03/EastEaves_0409.png",
+      "bytes": 4479134,
+      "shot": "S03",
+      "frame": 409
+    },
+    {
+      "path": "04_render/S03/EastEaves_0410.png",
+      "bytes": 4467702,
+      "shot": "S03",
+      "frame": 410
+    },
+    {
+      "path": "04_render/S03/EastEaves_0411.png",
+      "bytes": 4473039,
+      "shot": "S03",
+      "frame": 411
+    },
+    {
+      "path": "04_render/S03/EastEaves_0412.png",
+      "bytes": 4480690,
+      "shot": "S03",
+      "frame": 412
+    },
+    {
+      "path": "04_render/S03/EastEaves_0413.png",
+      "bytes": 4490759,
+      "shot": "S03",
+      "frame": 413
+    },
+    {
+      "path": "04_render/S03/EastEaves_0414.png",
+      "bytes": 4492985,
+      "shot": "S03",
+      "frame": 414
+    },
+    {
+      "path": "04_render/S03/EastEaves_0415.png",
+      "bytes": 4497108,
+      "shot": "S03",
+      "frame": 415
+    },
+    {
+      "path": "04_render/S03/EastEaves_0416.png",
+      "bytes": 4487934,
+      "shot": "S03",
+      "frame": 416
+    },
+    {
+      "path": "04_render/S03/EastEaves_0417.png",
+      "bytes": 4484906,
+      "shot": "S03",
+      "frame": 417
+    },
+    {
+      "path": "04_render/S03/EastEaves_0418.png",
+      "bytes": 4482608,
+      "shot": "S03",
+      "frame": 418
+    },
+    {
+      "path": "04_render/S03/EastEaves_0419.png",
+      "bytes": 4482704,
+      "shot": "S03",
+      "frame": 419
+    },
+    {
+      "path": "04_render/S03/EastEaves_0420.png",
+      "bytes": 4485431,
+      "shot": "S03",
+      "frame": 420
+    },
+    {
+      "path": "04_render/S03/EastEaves_0421.png",
+      "bytes": 4490015,
+      "shot": "S03",
+      "frame": 421
+    },
+    {
+      "path": "04_render/S03/EastEaves_0422.png",
+      "bytes": 4498423,
+      "shot": "S03",
+      "frame": 422
+    },
+    {
+      "path": "04_render/S04/EastEaves_0423.png",
+      "bytes": 4577800,
+      "shot": "S04",
+      "frame": 423
+    },
+    {
+      "path": "04_render/S04/EastEaves_0424.png",
+      "bytes": 4580431,
+      "shot": "S04",
+      "frame": 424
+    },
+    {
+      "path": "04_render/S04/EastEaves_0425.png",
+      "bytes": 4583741,
+      "shot": "S04",
+      "frame": 425
+    },
+    {
+      "path": "04_render/S04/EastEaves_0426.png",
+      "bytes": 4582330,
+      "shot": "S04",
+      "frame": 426
+    },
+    {
+      "path": "04_render/S04/EastEaves_0427.png",
+      "bytes": 4580438,
+      "shot": "S04",
+      "frame": 427
+    },
+    {
+      "path": "04_render/S04/EastEaves_0428.png",
+      "bytes": 4592218,
+      "shot": "S04",
+      "frame": 428
+    },
+    {
+      "path": "04_render/S04/EastEaves_0429.png",
+      "bytes": 4588177,
+      "shot": "S04",
+      "frame": 429
+    },
+    {
+      "path": "04_render/S04/EastEaves_0430.png",
+      "bytes": 4565382,
+      "shot": "S04",
+      "frame": 430
+    },
+    {
+      "path": "04_render/S04/EastEaves_0431.png",
+      "bytes": 4552137,
+      "shot": "S04",
+      "frame": 431
+    },
+    {
+      "path": "04_render/S04/EastEaves_0432.png",
+      "bytes": 4538950,
+      "shot": "S04",
+      "frame": 432
+    },
+    {
+      "path": "04_render/S04/EastEaves_0433.png",
+      "bytes": 4537536,
+      "shot": "S04",
+      "frame": 433
+    },
+    {
+      "path": "04_render/S04/EastEaves_0434.png",
+      "bytes": 4518220,
+      "shot": "S04",
+      "frame": 434
+    },
+    {
+      "path": "04_render/S04/EastEaves_0435.png",
+      "bytes": 4512724,
+      "shot": "S04",
+      "frame": 435
+    },
+    {
+      "path": "04_render/S04/EastEaves_0436.png",
+      "bytes": 4495312,
+      "shot": "S04",
+      "frame": 436
+    },
+    {
+      "path": "04_render/S04/EastEaves_0437.png",
+      "bytes": 4446854,
+      "shot": "S04",
+      "frame": 437
+    },
+    {
+      "path": "04_render/S04/EastEaves_0438.png",
+      "bytes": 4410465,
+      "shot": "S04",
+      "frame": 438
+    },
+    {
+      "path": "04_render/S04/EastEaves_0439.png",
+      "bytes": 4393149,
+      "shot": "S04",
+      "frame": 439
+    },
+    {
+      "path": "04_render/S04/EastEaves_0440.png",
+      "bytes": 4358349,
+      "shot": "S04",
+      "frame": 440
+    },
+    {
+      "path": "04_render/S04/EastEaves_0441.png",
+      "bytes": 4312931,
+      "shot": "S04",
+      "frame": 441
+    },
+    {
+      "path": "04_render/S04/EastEaves_0442.png",
+      "bytes": 4268911,
+      "shot": "S04",
+      "frame": 442
+    },
+    {
+      "path": "04_render/S04/EastEaves_0443.png",
+      "bytes": 4240171,
+      "shot": "S04",
+      "frame": 443
+    },
+    {
+      "path": "04_render/S04/EastEaves_0444.png",
+      "bytes": 4214637,
+      "shot": "S04",
+      "frame": 444
+    },
+    {
+      "path": "04_render/S04/EastEaves_0445.png",
+      "bytes": 4190502,
+      "shot": "S04",
+      "frame": 445
+    },
+    {
+      "path": "04_render/S04/EastEaves_0446.png",
+      "bytes": 4164077,
+      "shot": "S04",
+      "frame": 446
+    },
+    {
+      "path": "04_render/S04/EastEaves_0447.png",
+      "bytes": 4131411,
+      "shot": "S04",
+      "frame": 447
+    },
+    {
+      "path": "04_render/S04/EastEaves_0448.png",
+      "bytes": 4104404,
+      "shot": "S04",
+      "frame": 448
+    },
+    {
+      "path": "04_render/S04/EastEaves_0449.png",
+      "bytes": 4098331,
+      "shot": "S04",
+      "frame": 449
+    },
+    {
+      "path": "04_render/S04/EastEaves_0450.png",
+      "bytes": 4102428,
+      "shot": "S04",
+      "frame": 450
+    },
+    {
+      "path": "04_render/S04/EastEaves_0451.png",
+      "bytes": 4112719,
+      "shot": "S04",
+      "frame": 451
+    },
+    {
+      "path": "04_render/S04/EastEaves_0452.png",
+      "bytes": 4108635,
+      "shot": "S04",
+      "frame": 452
+    },
+    {
+      "path": "04_render/S04/EastEaves_0453.png",
+      "bytes": 4136559,
+      "shot": "S04",
+      "frame": 453
+    },
+    {
+      "path": "04_render/S04/EastEaves_0454.png",
+      "bytes": 4161312,
+      "shot": "S04",
+      "frame": 454
+    },
+    {
+      "path": "04_render/S04/EastEaves_0455.png",
+      "bytes": 4204322,
+      "shot": "S04",
+      "frame": 455
+    },
+    {
+      "path": "04_render/S04/EastEaves_0456.png",
+      "bytes": 4240949,
+      "shot": "S04",
+      "frame": 456
+    },
+    {
+      "path": "04_render/S04/EastEaves_0457.png",
+      "bytes": 4279867,
+      "shot": "S04",
+      "frame": 457
+    },
+    {
+      "path": "04_render/S04/EastEaves_0458.png",
+      "bytes": 4334170,
+      "shot": "S04",
+      "frame": 458
+    },
+    {
+      "path": "04_render/S04/EastEaves_0459.png",
+      "bytes": 4398516,
+      "shot": "S04",
+      "frame": 459
+    },
+    {
+      "path": "04_render/S04/EastEaves_0460.png",
+      "bytes": 4443946,
+      "shot": "S04",
+      "frame": 460
+    },
+    {
+      "path": "04_render/S04/EastEaves_0461.png",
+      "bytes": 4486506,
+      "shot": "S04",
+      "frame": 461
+    },
+    {
+      "path": "04_render/S04/EastEaves_0462.png",
+      "bytes": 4507373,
+      "shot": "S04",
+      "frame": 462
+    },
+    {
+      "path": "04_render/S04/EastEaves_0463.png",
+      "bytes": 4509402,
+      "shot": "S04",
+      "frame": 463
+    },
+    {
+      "path": "04_render/S04/EastEaves_0464.png",
+      "bytes": 4518752,
+      "shot": "S04",
+      "frame": 464
+    },
+    {
+      "path": "04_render/S04/EastEaves_0465.png",
+      "bytes": 4523889,
+      "shot": "S04",
+      "frame": 465
+    },
+    {
+      "path": "04_render/S04/EastEaves_0466.png",
+      "bytes": 4516220,
+      "shot": "S04",
+      "frame": 466
+    },
+    {
+      "path": "04_render/S04/EastEaves_0467.png",
+      "bytes": 4507927,
+      "shot": "S04",
+      "frame": 467
+    },
+    {
+      "path": "04_render/S04/EastEaves_0468.png",
+      "bytes": 4486126,
+      "shot": "S04",
+      "frame": 468
+    },
+    {
+      "path": "04_render/S04/EastEaves_0469.png",
+      "bytes": 4480434,
+      "shot": "S04",
+      "frame": 469
+    },
+    {
+      "path": "04_render/S04/EastEaves_0470.png",
+      "bytes": 4474838,
+      "shot": "S04",
+      "frame": 470
+    },
+    {
+      "path": "04_render/S04/EastEaves_0471.png",
+      "bytes": 4480737,
+      "shot": "S04",
+      "frame": 471
+    },
+    {
+      "path": "04_render/S04/EastEaves_0472.png",
+      "bytes": 4492922,
+      "shot": "S04",
+      "frame": 472
+    },
+    {
+      "path": "04_render/S04/EastEaves_0473.png",
+      "bytes": 4493384,
+      "shot": "S04",
+      "frame": 473
+    },
+    {
+      "path": "04_render/S04/EastEaves_0474.png",
+      "bytes": 4498335,
+      "shot": "S04",
+      "frame": 474
+    },
+    {
+      "path": "04_render/S04/EastEaves_0475.png",
+      "bytes": 4502167,
+      "shot": "S04",
+      "frame": 475
+    },
+    {
+      "path": "04_render/S04/EastEaves_0476.png",
+      "bytes": 4504322,
+      "shot": "S04",
+      "frame": 476
+    },
+    {
+      "path": "04_render/S04/EastEaves_0477.png",
+      "bytes": 4510067,
+      "shot": "S04",
+      "frame": 477
+    },
+    {
+      "path": "04_render/S04/EastEaves_0478.png",
+      "bytes": 4518459,
+      "shot": "S04",
+      "frame": 478
+    },
+    {
+      "path": "04_render/S04/EastEaves_0479.png",
+      "bytes": 4526970,
+      "shot": "S04",
+      "frame": 479
+    },
+    {
+      "path": "04_render/S04/EastEaves_0480.png",
+      "bytes": 4534735,
+      "shot": "S04",
+      "frame": 480
+    },
+    {
+      "path": "04_render/S04/EastEaves_0481.png",
+      "bytes": 4544171,
+      "shot": "S04",
+      "frame": 481
+    },
+    {
+      "path": "04_render/S04/EastEaves_0482.png",
+      "bytes": 4561470,
+      "shot": "S04",
+      "frame": 482
+    },
+    {
+      "path": "04_render/S04/EastEaves_0483.png",
+      "bytes": 4568104,
+      "shot": "S04",
+      "frame": 483
+    },
+    {
+      "path": "04_render/S04/EastEaves_0484.png",
+      "bytes": 4561149,
+      "shot": "S04",
+      "frame": 484
+    },
+    {
+      "path": "04_render/S04/EastEaves_0485.png",
+      "bytes": 4583397,
+      "shot": "S04",
+      "frame": 485
+    },
+    {
+      "path": "04_render/S04/EastEaves_0486.png",
+      "bytes": 4619875,
+      "shot": "S04",
+      "frame": 486
+    },
+    {
+      "path": "04_render/S04/EastEaves_0487.png",
+      "bytes": 4636677,
+      "shot": "S04",
+      "frame": 487
+    },
+    {
+      "path": "04_render/S04/EastEaves_0488.png",
+      "bytes": 4635919,
+      "shot": "S04",
+      "frame": 488
+    },
+    {
+      "path": "04_render/S04/EastEaves_0489.png",
+      "bytes": 4647099,
+      "shot": "S04",
+      "frame": 489
+    },
+    {
+      "path": "04_render/S04/EastEaves_0490.png",
+      "bytes": 4692102,
+      "shot": "S04",
+      "frame": 490
+    },
+    {
+      "path": "04_render/S04/EastEaves_0491.png",
+      "bytes": 4709532,
+      "shot": "S04",
+      "frame": 491
+    },
+    {
+      "path": "04_render/S04/EastEaves_0492.png",
+      "bytes": 4687079,
+      "shot": "S04",
+      "frame": 492
+    },
+    {
+      "path": "04_render/S04/EastEaves_0493.png",
+      "bytes": 4671186,
+      "shot": "S04",
+      "frame": 493
+    },
+    {
+      "path": "04_render/S04/EastEaves_0494.png",
+      "bytes": 4685221,
+      "shot": "S04",
+      "frame": 494
+    },
+    {
+      "path": "04_render/S04/EastEaves_0495.png",
+      "bytes": 4682687,
+      "shot": "S04",
+      "frame": 495
+    },
+    {
+      "path": "04_render/S04/EastEaves_0496.png",
+      "bytes": 4676189,
+      "shot": "S04",
+      "frame": 496
+    },
+    {
+      "path": "04_render/S04/EastEaves_0497.png",
+      "bytes": 4667728,
+      "shot": "S04",
+      "frame": 497
+    },
+    {
+      "path": "04_render/S04/EastEaves_0498.png",
+      "bytes": 4665933,
+      "shot": "S04",
+      "frame": 498
+    },
+    {
+      "path": "04_render/S04/EastEaves_0499.png",
+      "bytes": 4664953,
+      "shot": "S04",
+      "frame": 499
+    },
+    {
+      "path": "04_render/S04/EastEaves_0500.png",
+      "bytes": 4666576,
+      "shot": "S04",
+      "frame": 500
+    },
+    {
+      "path": "04_render/S04/EastEaves_0501.png",
+      "bytes": 4669011,
+      "shot": "S04",
+      "frame": 501
+    },
+    {
+      "path": "04_render/S04/EastEaves_0502.png",
+      "bytes": 4672214,
+      "shot": "S04",
+      "frame": 502
+    },
+    {
+      "path": "04_render/S04/EastEaves_0503.png",
+      "bytes": 4677055,
+      "shot": "S04",
+      "frame": 503
+    },
+    {
+      "path": "04_render/S04/EastEaves_0504.png",
+      "bytes": 4680787,
+      "shot": "S04",
+      "frame": 504
+    },
+    {
+      "path": "04_render/S04/EastEaves_0505.png",
+      "bytes": 4682624,
+      "shot": "S04",
+      "frame": 505
+    },
+    {
+      "path": "04_render/S04/EastEaves_0506.png",
+      "bytes": 4684451,
+      "shot": "S04",
+      "frame": 506
+    },
+    {
+      "path": "04_render/S04/EastEaves_0507.png",
+      "bytes": 4688614,
+      "shot": "S04",
+      "frame": 507
+    },
+    {
+      "path": "04_render/S04/EastEaves_0508.png",
+      "bytes": 4689699,
+      "shot": "S04",
+      "frame": 508
+    },
+    {
+      "path": "04_render/S04/EastEaves_0509.png",
+      "bytes": 4689034,
+      "shot": "S04",
+      "frame": 509
+    },
+    {
+      "path": "04_render/S04/EastEaves_0510.png",
+      "bytes": 4688374,
+      "shot": "S04",
+      "frame": 510
+    },
+    {
+      "path": "04_render/S04/EastEaves_0511.png",
+      "bytes": 4687276,
+      "shot": "S04",
+      "frame": 511
+    },
+    {
+      "path": "04_render/S04/EastEaves_0512.png",
+      "bytes": 4684060,
+      "shot": "S04",
+      "frame": 512
+    },
+    {
+      "path": "04_render/S04/EastEaves_0513.png",
+      "bytes": 4682380,
+      "shot": "S04",
+      "frame": 513
+    },
+    {
+      "path": "04_render/S04/EastEaves_0514.png",
+      "bytes": 4681894,
+      "shot": "S04",
+      "frame": 514
+    },
+    {
+      "path": "04_render/S04/EastEaves_0515.png",
+      "bytes": 4677848,
+      "shot": "S04",
+      "frame": 515
+    },
+    {
+      "path": "04_render/S04/EastEaves_0516.png",
+      "bytes": 4671833,
+      "shot": "S04",
+      "frame": 516
+    },
+    {
+      "path": "04_render/S04/EastEaves_0517.png",
+      "bytes": 4667431,
+      "shot": "S04",
+      "frame": 517
+    },
+    {
+      "path": "04_render/S04/EastEaves_0518.png",
+      "bytes": 4662060,
+      "shot": "S04",
+      "frame": 518
+    },
+    {
+      "path": "04_render/S04/EastEaves_0519.png",
+      "bytes": 4657658,
+      "shot": "S04",
+      "frame": 519
+    },
+    {
+      "path": "04_render/S04/EastEaves_0520.png",
+      "bytes": 4647515,
+      "shot": "S04",
+      "frame": 520
+    },
+    {
+      "path": "04_render/S04/EastEaves_0521.png",
+      "bytes": 4639059,
+      "shot": "S04",
+      "frame": 521
+    },
+    {
+      "path": "04_render/S04/EastEaves_0522.png",
+      "bytes": 4629643,
+      "shot": "S04",
+      "frame": 522
+    },
+    {
+      "path": "04_render/S04/EastEaves_0523.png",
+      "bytes": 4619190,
+      "shot": "S04",
+      "frame": 523
+    },
+    {
+      "path": "04_render/S04/EastEaves_0524.png",
+      "bytes": 4612657,
+      "shot": "S04",
+      "frame": 524
+    },
+    {
+      "path": "04_render/S04/EastEaves_0525.png",
+      "bytes": 4603778,
+      "shot": "S04",
+      "frame": 525
+    },
+    {
+      "path": "04_render/S04/EastEaves_0526.png",
+      "bytes": 4593880,
+      "shot": "S04",
+      "frame": 526
+    },
+    {
+      "path": "04_render/S04/EastEaves_0527.png",
+      "bytes": 4586626,
+      "shot": "S04",
+      "frame": 527
+    },
+    {
+      "path": "04_render/S04/EastEaves_0528.png",
+      "bytes": 4580536,
+      "shot": "S04",
+      "frame": 528
+    },
+    {
+      "path": "04_render/S04/EastEaves_0529.png",
+      "bytes": 4574060,
+      "shot": "S04",
+      "frame": 529
+    },
+    {
+      "path": "04_render/S04/EastEaves_0530.png",
+      "bytes": 4569350,
+      "shot": "S04",
+      "frame": 530
+    },
+    {
+      "path": "04_render/S04/EastEaves_0531.png",
+      "bytes": 4565983,
+      "shot": "S04",
+      "frame": 531
+    },
+    {
+      "path": "04_render/S04/EastEaves_0532.png",
+      "bytes": 4563408,
+      "shot": "S04",
+      "frame": 532
+    },
+    {
+      "path": "04_render/S04/EastEaves_0533.png",
+      "bytes": 4560901,
+      "shot": "S04",
+      "frame": 533
+    },
+    {
+      "path": "04_render/S04/EastEaves_0534.png",
+      "bytes": 4560711,
+      "shot": "S04",
+      "frame": 534
+    },
+    {
+      "path": "04_render/S04/EastEaves_0535.png",
+      "bytes": 4557059,
+      "shot": "S04",
+      "frame": 535
+    },
+    {
+      "path": "04_render/S04/EastEaves_0536.png",
+      "bytes": 4555501,
+      "shot": "S04",
+      "frame": 536
+    },
+    {
+      "path": "04_render/S04/EastEaves_0537.png",
+      "bytes": 4554965,
+      "shot": "S04",
+      "frame": 537
+    },
+    {
+      "path": "04_render/S04/EastEaves_0538.png",
+      "bytes": 4554658,
+      "shot": "S04",
+      "frame": 538
+    },
+    {
+      "path": "04_render/S04/EastEaves_0539.png",
+      "bytes": 4556727,
+      "shot": "S04",
+      "frame": 539
+    },
+    {
+      "path": "04_render/S04/EastEaves_0540.png",
+      "bytes": 4561227,
+      "shot": "S04",
+      "frame": 540
+    },
+    {
+      "path": "04_render/S04/EastEaves_0541.png",
+      "bytes": 4566237,
+      "shot": "S04",
+      "frame": 541
+    },
+    {
+      "path": "04_render/S04/EastEaves_0542.png",
+      "bytes": 4567503,
+      "shot": "S04",
+      "frame": 542
+    },
+    {
+      "path": "04_render/S04/EastEaves_0543.png",
+      "bytes": 4564828,
+      "shot": "S04",
+      "frame": 543
+    },
+    {
+      "path": "04_render/S04/EastEaves_0544.png",
+      "bytes": 4561325,
+      "shot": "S04",
+      "frame": 544
+    },
+    {
+      "path": "04_render/S04/EastEaves_0545.png",
+      "bytes": 4555094,
+      "shot": "S04",
+      "frame": 545
+    },
+    {
+      "path": "04_render/S04/EastEaves_0546.png",
+      "bytes": 4551724,
+      "shot": "S04",
+      "frame": 546
+    },
+    {
+      "path": "04_render/S04/EastEaves_0547.png",
+      "bytes": 4552044,
+      "shot": "S04",
+      "frame": 547
+    },
+    {
+      "path": "04_render/S04/EastEaves_0548.png",
+      "bytes": 4543684,
+      "shot": "S04",
+      "frame": 548
+    },
+    {
+      "path": "04_render/S04/EastEaves_0549.png",
+      "bytes": 4534278,
+      "shot": "S04",
+      "frame": 549
+    },
+    {
+      "path": "04_render/S04/EastEaves_0550.png",
+      "bytes": 4523088,
+      "shot": "S04",
+      "frame": 550
+    },
+    {
+      "path": "04_render/S04/EastEaves_0551.png",
+      "bytes": 4512312,
+      "shot": "S04",
+      "frame": 551
+    },
+    {
+      "path": "04_render/S04/EastEaves_0552.png",
+      "bytes": 4500427,
+      "shot": "S04",
+      "frame": 552
+    },
+    {
+      "path": "04_render/S04/EastEaves_0553.png",
+      "bytes": 4489550,
+      "shot": "S04",
+      "frame": 553
+    },
+    {
+      "path": "04_render/S04/EastEaves_0554.png",
+      "bytes": 4479414,
+      "shot": "S04",
+      "frame": 554
+    },
+    {
+      "path": "04_render/S04/EastEaves_0555.png",
+      "bytes": 4467938,
+      "shot": "S04",
+      "frame": 555
+    },
+    {
+      "path": "04_render/S04/EastEaves_0556.png",
+      "bytes": 4459287,
+      "shot": "S04",
+      "frame": 556
+    },
+    {
+      "path": "04_render/S04/EastEaves_0557.png",
+      "bytes": 4449495,
+      "shot": "S04",
+      "frame": 557
+    },
+    {
+      "path": "04_render/S04/EastEaves_0558.png",
+      "bytes": 4444426,
+      "shot": "S04",
+      "frame": 558
+    },
+    {
+      "path": "04_render/S04/EastEaves_0559.png",
+      "bytes": 4442303,
+      "shot": "S04",
+      "frame": 559
+    },
+    {
+      "path": "04_render/S04/EastEaves_0560.png",
+      "bytes": 4446132,
+      "shot": "S04",
+      "frame": 560
+    },
+    {
+      "path": "04_render/S04/EastEaves_0561.png",
+      "bytes": 4448085,
+      "shot": "S04",
+      "frame": 561
+    },
+    {
+      "path": "04_render/S04/EastEaves_0562.png",
+      "bytes": 4452714,
+      "shot": "S04",
+      "frame": 562
+    },
+    {
+      "path": "04_render/S04/EastEaves_0563.png",
+      "bytes": 4457384,
+      "shot": "S04",
+      "frame": 563
+    },
+    {
+      "path": "04_render/S04/EastEaves_0564.png",
+      "bytes": 4459329,
+      "shot": "S04",
+      "frame": 564
+    },
+    {
+      "path": "04_render/S04/EastEaves_0565.png",
+      "bytes": 4461447,
+      "shot": "S04",
+      "frame": 565
+    },
+    {
+      "path": "04_render/S04/EastEaves_0566.png",
+      "bytes": 4464639,
+      "shot": "S04",
+      "frame": 566
+    },
+    {
+      "path": "04_render/S04/EastEaves_0567.png",
+      "bytes": 4465155,
+      "shot": "S04",
+      "frame": 567
+    },
+    {
+      "path": "04_render/S04/EastEaves_0568.png",
+      "bytes": 4468390,
+      "shot": "S04",
+      "frame": 568
+    },
+    {
+      "path": "04_render/S04/EastEaves_0569.png",
+      "bytes": 4467762,
+      "shot": "S04",
+      "frame": 569
+    },
+    {
+      "path": "04_render/S04/EastEaves_0570.png",
+      "bytes": 4470841,
+      "shot": "S04",
+      "frame": 570
+    },
+    {
+      "path": "04_render/S04/EastEaves_0571.png",
+      "bytes": 4485203,
+      "shot": "S04",
+      "frame": 571
+    },
+    {
+      "path": "04_render/S04/EastEaves_0572.png",
+      "bytes": 4500565,
+      "shot": "S04",
+      "frame": 572
+    },
+    {
+      "path": "04_render/S04/EastEaves_0573.png",
+      "bytes": 4504539,
+      "shot": "S04",
+      "frame": 573
+    },
+    {
+      "path": "04_render/S04/EastEaves_0574.png",
+      "bytes": 4506145,
+      "shot": "S04",
+      "frame": 574
+    },
+    {
+      "path": "04_render/S04/EastEaves_0575.png",
+      "bytes": 4503580,
+      "shot": "S04",
+      "frame": 575
+    },
+    {
+      "path": "04_render/S04/EastEaves_0576.png",
+      "bytes": 4501377,
+      "shot": "S04",
+      "frame": 576
+    },
+    {
+      "path": "05_edit/RENDER.md",
+      "bytes": 3114
+    },
+    {
+      "path": "05_edit/export.py",
+      "bytes": 3469
+    },
+    {
+      "path": "05_edit/inspect_scene.py",
+      "bytes": 15372
+    },
+    {
+      "path": "06_audio/TRACK.md",
+      "bytes": 241
+    },
+    {
+      "path": "07_output/EastEaves.mp4",
+      "bytes": 53573899
+    },
+    {
+      "path": "08_preview/S01/S01.mp4",
+      "bytes": 888059,
+      "shot": "S01"
+    },
+    {
+      "path": "08_preview/S01/check_0078.png",
+      "bytes": 3987600,
+      "shot": "S01"
+    },
+    {
+      "path": "08_preview/S01/contact.png",
+      "bytes": 1452518,
+      "shot": "S01"
+    },
+    {
+      "path": "08_preview/S02/S02.mp4",
+      "bytes": 774059,
+      "shot": "S02"
+    },
+    {
+      "path": "08_preview/S02/check_0222.png",
+      "bytes": 4493079,
+      "shot": "S02"
+    },
+    {
+      "path": "08_preview/S02/contact.png",
+      "bytes": 1629985,
+      "shot": "S02"
+    },
+    {
+      "path": "08_preview/S03/S03.mp4",
+      "bytes": 786747,
+      "shot": "S03"
+    },
+    {
+      "path": "08_preview/S03/check_0355.png",
+      "bytes": 4483250,
+      "shot": "S03"
+    },
+    {
+      "path": "08_preview/S03/contact.png",
+      "bytes": 1587316,
+      "shot": "S03"
+    },
+    {
+      "path": "08_preview/S04/S04.mp4",
+      "bytes": 880861,
+      "shot": "S04"
+    },
+    {
+      "path": "08_preview/S04/check_0499.png",
+      "bytes": 4664953,
+      "shot": "S04"
+    },
+    {
+      "path": "08_preview/S04/contact.png",
+      "bytes": 1727126,
+      "shot": "S04"
+    },
+    {
+      "path": "08_preview/frames.csv",
+      "bytes": 38669
+    },
+    {
+      "path": "README.md",
+      "bytes": 3923
+    },
+    {
+      "path": "TEST.md",
+      "bytes": 4391
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 81410
+    },
+    {
+      "path": "rights/BOM.csv",
+      "bytes": 1679
+    },
+    {
+      "path": "rights/GRANT.md",
+      "bytes": 1112
+    },
+    {
+      "path": "rights/SOURCE.md",
+      "bytes": 2083
+    },
+    {
+      "path": "shotlist.csv",
+      "bytes": 1252
+    }
+  ],
+  "unpacked_bytes": 2690716026
+}
